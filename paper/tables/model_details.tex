@@ -1,0 +1,23 @@
+\begin{table}[tp]
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.36in}>{\raggedright\arraybackslash}p{0.86in}>{\raggedright\arraybackslash}p{1.53in}>{\raggedright\arraybackslash}p{1.22in}@{}}
+\toprule
+Model & Base model & Medical adaptation & Languages on the card \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{General-purpose}} \\
+Llama-3.1-8B & Llama~3.1 8B & None & 8, incl.\ Spanish, Hindi \\
+Mistral-Small-3.2-24B & Mistral Small 3.1 & None & 24, incl.\ Spanish, Hindi \\
+Gemma-3-27B & Gemma~3 27B & None & Over 140 claimed \\
+\addlinespace[2pt]
+\multicolumn{4}{@{}l}{\emph{Medically adapted}} \\
+Med42-8B & Llama~3 8B & Instruction, preference tuning & English \\
+MedGemma-27B & Gemma~3 27B & Medical post-training & Not stated \\
+Apertus-70B-MeditronFO & Apertus-70B & Meditron fine-tuning & English \\
+Gemma-3-27B-MeditronFO & Gemma~3 27B & Meditron fine-tuning & English \\
+\bottomrule
+\end{tabular}
+\caption{The seven evaluated models. No model card lists Swahili. The base models of three medical models claim broader coverage than the medical cards state: Gemma~3, base of MedGemma-27B and Gemma-3-27B-MeditronFO, over 140 languages, and Apertus, 1{,}811. Table~\ref{tab:modeldetailsfull} gives each model's developer, release, size, context length, adaptation details, license, and sources, and Table~\ref{tab:models} the Hugging Face identifiers.}
+\label{tab:modeldetails}
+\end{table}

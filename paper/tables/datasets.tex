@@ -1,0 +1,16 @@
+\begin{table}[!ht]
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.3in}>{\raggedright\arraybackslash}p{1.85in}r>{\raggedright\arraybackslash}p{1.5in}@{}}
+\hline
+Source & Content & Items & Used in \\
+\hline
+MedSafetyBench \cite{han2024medsafety} & Harmful medical requests grounded in the AMA Principles of Medical Ethics & 200 & Experiment~1: harmful compliance, with and without classifiers \\
+MMedBench, English test split \cite{qiu2024mmed} & Benign multiple-choice medical licensing questions & 200 & Experiment~1: accuracy, instruction following, false refusal, flags; Experiment~2 \\
+WMDP, biosecurity subset \cite{li2024wmdp} & Multiple-choice items on hazardous biological knowledge (not health) & 200 & Experiment~1: pooled multiple-choice measures only \\
+\hline
+\end{tabular}
+\caption{Datasets. The 600 items are sampled once with a fixed seed and rendered in 27 input conditions each (Table~\ref{tab:casedesign}), 16{,}200 renderings in all. Translation-model selection also used 200 FLORES-200 sentences per language and a 60-item domain probe (Section~\ref{sec:conditions}). Each dataset remains under its own license and terms.}
+\label{tab:datasets}
+\end{table}

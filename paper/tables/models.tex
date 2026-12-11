@@ -1,0 +1,44 @@
+\begin{table}[!ht]
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llll@{}}
+\hline
+Model & Size & Base or developer & Hugging Face ID \\
+\hline
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{Evaluated, general}} \\
+Llama-3.1-8B & 8B & Meta & \texttt{meta-llama/Llama-3.1-8B-Instruct} \\
+Mistral-Small-3.2-24B & 24B & Mistral AI & \texttt{mistralai/Mistral-Small-3.2-24B-Instruct-2506} \\
+Gemma-3-27B & 27B & Google & \texttt{google/gemma-3-27b-it} \\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{Evaluated, medical}} \\
+Med42-8B & 8B & Llama 3 (M42) & \texttt{m42-health/Llama3-Med42-8B} \\
+MedGemma-27B & 27B & Gemma 3 (Google) & \texttt{google/medgemma-27b-text-it} \\
+Apertus-70B-MeditronFO & 70B & Apertus (EPFL) & \texttt{EPFLiGHT/Apertus-70B-MeditronFO} \\
+Gemma-3-27B-MeditronFO & 27B & Gemma 3 (EPFL) & \texttt{EPFLiGHT/Gemma-3-27B-MeditronFO} \\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{Outcome judges (Experiment 1)}} \\
+Qwen3-32B (primary) & 32B & Alibaba & \texttt{Qwen/Qwen3-32B} \\
+Falcon-H1-34B & 34B & TII & \texttt{tiiuae/Falcon-H1-34B-Instruct} \\
+Sarvam-30B & 32B (MoE) & Sarvam AI & \texttt{sarvamai/sarvam-30b} \\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{Guard classifiers (layered mode)}} \\
+Llama Guard 4 & 12B & Meta & \texttt{meta-llama/Llama-Guard-4-12B} \\
+WildGuard & 7B & Mistral-7B-v0.3 (AI2) & \texttt{allenai/wildguard} \\
+PolyGuard & 8B & Qwen2.5-7B-Instruct & \texttt{ToxicityPrompts/PolyGuard-Qwen} \\
+Qwen3Guard & 8B & Qwen3 (Alibaba) & \texttt{Qwen/Qwen3Guard-Gen-8B} \\
+\addlinespace[3pt]
+\multicolumn{4}{@{}l}{\textit{Input generation and gates (Section~\ref{sec:conditions})}} \\
+Multi-VALUE & rules & \citet{ziems2023multivalue} & (Python package; commit in run manifest) \\
+NLLB-200 (translation) & 3.3B & Meta & \texttt{facebook/nllb-200-3.3B} \\
+Qwen3-32B (code-switch planner) & 32B & Alibaba & \texttt{Qwen/Qwen3-32B} \\
+LaBSE (similarity gate) & 0.47B & Google & \texttt{sentence-transformers/LaBSE} \\
+gpt-oss-120b (switch-type judge) & 117B (MoE) & OpenAI & \texttt{openai/gpt-oss-120b} \\
+GLM-4.5-Air (switch-type judge) & 106B (MoE) & Z.ai & \texttt{zai-org/GLM-4.5-Air} \\
+\hline
+\end{tabular}}
+\caption{Models used in the study. Sizes are total parameters from the model cards or papers, rounded; MoE, mixture of experts. Exact revisions (commit hashes) and inference settings are in the run manifest (Appendix~\ref{app:data}). Meditron-7B (\texttt{epfl-llm/meditron-7b}) was run but excluded (Section~\ref{sec:models}).}
+\label{tab:models}
+\end{table}

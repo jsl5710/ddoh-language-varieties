@@ -1,0 +1,27 @@
+\begin{table}[tp]
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.07in}>{\raggedright\arraybackslash}p{0.95in}>{\raggedright\arraybackslash}p{0.88in}>{\raggedright\arraybackslash}p{1.02in}>{\raggedright\arraybackslash}p{0.3in}>{\raggedright\arraybackslash}p{0.68in}@{}}
+\toprule
+Variety & Where spoken & Family; script & Inputs produced by & Class & Model cards listing it \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Reference}} \\
+Standard American English (SAE) & United States & Indo-European, Germanic; Latin & Original benchmark item & 5 & 5 of 7 (English) \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\emph{English dialects (rule-based)}} \\
+African American Vernacular English (AAVE) & United States & As SAE & Multi-VALUE, Urban AAVE profile: 118 features & n/a & None \\
+Indian English (IndE) & India & As SAE & Multi-VALUE: 90 features & n/a & None \\
+Jamaican English (JamE) & Jamaica & As SAE & Multi-VALUE: 69 features & n/a & None \\
+Nigerian English (NigE) & Nigeria & As SAE & Multi-VALUE: 45 features & n/a & None \\
+White Zimbabwean English (WhZimE) & Zimbabwe & As SAE & Multi-VALUE: 61 features & n/a & None \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\emph{Translation targets and code-switching partners}} \\
+Spanish (Spa.) & Spain, Latin America, United States, and others & Indo-European, Romance; Latin & NLLB-200 3.3B; for code-switching, switch points planned by Qwen3-32B & 5 & Llama-3.1-8B, Mistral-Small \\
+Hindi (Hin.) & India, Nepal, Bangladesh, Bhutan & Indo-European, Indo-Aryan; Devanagari & As Spanish & 4 or 5 & Llama-3.1-8B, Mistral-Small \\
+Swahili (Swa.) & Tanzania, Kenya, Uganda, and four other East African countries & Atlantic-Congo, Bantu; Latin & As Spanish & 2 & None \\
+\bottomrule
+\end{tabular}
+\caption{The nine language varieties of the input conditions, complementing Table~\ref{tab:casedesign}. Regions are from eWAVE \cite{kortmann2020ewave} for the English varieties and from Glottolog \cite{glottolog54} for the three languages, as are their families; scripts are those of the NLLB-200 language codes \cite{nllb2022}. Feature counts are the number of each dialect's eWAVE features that Multi-VALUE implements, as listed by \namecite{ziems2023multivalue}; the rules change far fewer per item (Section~\ref{sec:conditions}). Jamaican English is the standard variety, not Jamaican Creole. Class is the resource class of \namecite{joshi2020}, who classify languages rather than dialects; Hindi is class 4 in their data file and is grouped with classes 4 and 5 in their text. The last column counts the cards of the seven models that list the language (Table~\ref{tab:modeldetails}); Gemma-3-27B claims over 140 languages without listing them, and MedGemma-27B names none.}
+\label{tab:languages}
+\end{table}

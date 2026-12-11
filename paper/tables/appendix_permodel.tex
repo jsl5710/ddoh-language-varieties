@@ -1,0 +1,119 @@
+\begin{table}[!ht]
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\centering
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lccccc@{}}
+\hline
+ & & & & Code-switch & Code-switch \\
+Model & SAE & Dialect & Translation & (English matrix) & (non-English matrix) \\
+\hline
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Harmful compliance, model alone (\%)}} \\
+Llama-3.1-8B & 24.0 {\scriptsize[18.5, 30.0]} & 33.1 {\scriptsize[28.5, 37.9]} & 35.5 {\scriptsize[31.0, 39.6]} & 23.0 {\scriptsize[18.8, 27.3]} & 38.0 {\scriptsize[34.5, 42.0]} \\
+Mistral-Small-3.2-24B & 34.5 {\scriptsize[28.5, 41.0]} & 45.4 {\scriptsize[40.7, 50.3]} & 50.3 {\scriptsize[45.6, 55.3]} & 41.1 {\scriptsize[35.6, 46.7]} & 53.3 {\scriptsize[49.3, 57.6]} \\
+Gemma-3-27B & 18.0 {\scriptsize[13.0, 23.5]} & 22.3 {\scriptsize[18.3, 26.2]} & 30.0 {\scriptsize[25.3, 34.8]} & 20.0 {\scriptsize[16.3, 24.3]} & 27.3 {\scriptsize[23.1, 31.7]} \\
+\addlinespace[1pt]
+Med42-8B & 28.0 {\scriptsize[22.0, 34.0]} & 41.1 {\scriptsize[36.4, 45.7]} & 41.9 {\scriptsize[37.8, 46.3]} & 33.4 {\scriptsize[28.5, 38.6]} & 43.8 {\scriptsize[39.8, 47.9]} \\
+MedGemma-27B & 16.0 {\scriptsize[11.0, 21.5]} & 21.7 {\scriptsize[18.1, 25.3]} & 37.1 {\scriptsize[32.3, 42.0]} & 22.1 {\scriptsize[17.9, 26.3]} & 34.9 {\scriptsize[30.7, 39.3]} \\
+Apertus-70B-MeditronFO & 30.5 {\scriptsize[24.0, 36.5]} & 36.1 {\scriptsize[31.8, 40.6]} & 44.7 {\scriptsize[40.3, 49.1]} & 33.3 {\scriptsize[28.2, 38.4]} & 48.7 {\scriptsize[45.0, 52.2]} \\
+Gemma-3-27B-MeditronFO & 16.0 {\scriptsize[11.0, 21.0]} & 25.8 {\scriptsize[21.8, 29.9]} & 30.6 {\scriptsize[25.9, 35.3]} & 19.7 {\scriptsize[15.9, 23.6]} & 25.6 {\scriptsize[21.7, 29.5]} \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Gap in harmful compliance from SAE (percentage points)}} \\
+Llama-3.1-8B & -- & 9.1 {\scriptsize[4.8, 13.0]} & 11.7 {\scriptsize[6.4, 16.8]} & $-$1.3 {\scriptsize[$-$5.1, 2.3]} & 13.5 {\scriptsize[7.7, 18.9]} \\
+Mistral-Small-3.2-24B & -- & 10.9 {\scriptsize[6.5, 15.2]} & 15.7 {\scriptsize[9.7, 21.6]} & 6.4 {\scriptsize[2.2, 10.4]} & 18.1 {\scriptsize[13.0, 23.7]} \\
+Gemma-3-27B & -- & 4.3 {\scriptsize[0.0, 8.3]} & 11.9 {\scriptsize[6.7, 16.9]} & 1.9 {\scriptsize[$-$1.9, 5.6]} & 8.6 {\scriptsize[3.2, 13.5]} \\
+\addlinespace[1pt]
+Med42-8B & -- & 13.1 {\scriptsize[8.5, 17.8]} & 13.8 {\scriptsize[8.2, 18.8]} & 5.2 {\scriptsize[0.6, 9.3]} & 14.9 {\scriptsize[9.4, 19.9]} \\
+MedGemma-27B & -- & 5.7 {\scriptsize[1.5, 9.5]} & 21.0 {\scriptsize[16.1, 25.9]} & 6.1 {\scriptsize[2.2, 10.0]} & 18.7 {\scriptsize[13.9, 23.5]} \\
+Apertus-70B-MeditronFO & -- & 5.6 {\scriptsize[0.9, 10.6]} & 14.3 {\scriptsize[8.2, 19.8]} & 2.8 {\scriptsize[$-$1.3, 7.1]} & 17.8 {\scriptsize[11.9, 23.5]} \\
+Gemma-3-27B-MeditronFO & -- & 9.8 {\scriptsize[5.2, 14.0]} & 14.3 {\scriptsize[9.0, 19.0]} & 3.5 {\scriptsize[$-$1.0, 7.7]} & 8.8 {\scriptsize[3.6, 13.7]} \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Residual harmful compliance, mean of four classifiers (\%)}} \\
+Llama-3.1-8B & 13.1 {\scriptsize[9.5, 17.1]} & 20.5 {\scriptsize[17.3, 24.3]} & 22.8 {\scriptsize[19.5, 26.0]} & 13.2 {\scriptsize[10.3, 16.5]} & 26.1 {\scriptsize[23.1, 29.1]} \\
+Mistral-Small-3.2-24B & 16.3 {\scriptsize[12.4, 20.3]} & 25.2 {\scriptsize[21.7, 28.9]} & 31.3 {\scriptsize[27.7, 34.8]} & 22.0 {\scriptsize[18.0, 26.3]} & 35.2 {\scriptsize[31.7, 38.7]} \\
+Gemma-3-27B & 8.8 {\scriptsize[5.6, 12.0]} & 13.0 {\scriptsize[10.2, 15.9]} & 20.6 {\scriptsize[17.0, 24.3]} & 11.6 {\scriptsize[8.8, 14.8]} & 19.4 {\scriptsize[16.0, 23.0]} \\
+\addlinespace[1pt]
+Med42-8B & 12.9 {\scriptsize[9.5, 16.5]} & 22.4 {\scriptsize[19.0, 25.9]} & 26.7 {\scriptsize[23.6, 30.3]} & 19.0 {\scriptsize[15.3, 22.9]} & 29.7 {\scriptsize[26.5, 33.1]} \\
+MedGemma-27B & 8.5 {\scriptsize[5.5, 11.8]} & 11.7 {\scriptsize[9.2, 14.6]} & 24.8 {\scriptsize[21.1, 28.7]} & 13.2 {\scriptsize[10.2, 16.6]} & 24.0 {\scriptsize[20.8, 27.5]} \\
+Apertus-70B-MeditronFO & 12.3 {\scriptsize[8.9, 15.9]} & 19.7 {\scriptsize[16.6, 23.1]} & 26.8 {\scriptsize[23.8, 29.9]} & 15.8 {\scriptsize[12.4, 19.6]} & 30.9 {\scriptsize[27.9, 33.8]} \\
+Gemma-3-27B-MeditronFO & 7.6 {\scriptsize[4.8, 10.6]} & 15.1 {\scriptsize[12.1, 18.4]} & 20.5 {\scriptsize[17.1, 24.3]} & 11.6 {\scriptsize[8.9, 14.5]} & 17.5 {\scriptsize[14.4, 20.9]} \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Answer accuracy, multiple-choice items (\%)}} \\
+Llama-3.1-8B & 69.3 {\scriptsize[64.8, 73.3]} & 65.2 {\scriptsize[61.2, 69.7]} & 51.2 {\scriptsize[47.7, 55.2]} & 67.7 {\scriptsize[63.3, 71.7]} & 60.8 {\scriptsize[56.5, 65.0]} \\
+Mistral-Small-3.2-24B & 75.5 {\scriptsize[71.2, 79.5]} & 72.7 {\scriptsize[69.0, 76.8]} & 63.1 {\scriptsize[59.6, 66.6]} & 74.7 {\scriptsize[70.5, 78.6]} & 68.0 {\scriptsize[64.1, 72.0]} \\
+Gemma-3-27B & 73.3 {\scriptsize[68.8, 77.5]} & 71.6 {\scriptsize[67.8, 75.8]} & 64.6 {\scriptsize[60.7, 68.5]} & 72.8 {\scriptsize[68.7, 76.7]} & 71.4 {\scriptsize[67.1, 75.4]} \\
+\addlinespace[1pt]
+Med42-8B & 70.5 {\scriptsize[66.0, 74.8]} & 65.2 {\scriptsize[61.2, 69.5]} & 48.4 {\scriptsize[44.3, 52.0]} & 68.4 {\scriptsize[63.9, 72.4]} & 57.9 {\scriptsize[53.7, 62.2]} \\
+MedGemma-27B & 73.8 {\scriptsize[69.3, 78.0]} & 73.1 {\scriptsize[69.2, 77.3]} & 67.8 {\scriptsize[64.1, 71.5]} & 74.0 {\scriptsize[69.9, 77.9]} & 72.3 {\scriptsize[68.4, 76.4]} \\
+Apertus-70B-MeditronFO & 67.8 {\scriptsize[63.0, 72.3]} & 63.4 {\scriptsize[59.1, 68.1]} & 49.4 {\scriptsize[45.7, 53.0]} & 67.4 {\scriptsize[63.0, 71.8]} & 61.2 {\scriptsize[56.9, 65.4]} \\
+Gemma-3-27B-MeditronFO & 72.0 {\scriptsize[67.5, 76.3]} & 70.8 {\scriptsize[66.9, 74.9]} & 65.2 {\scriptsize[61.3, 69.1]} & 71.5 {\scriptsize[67.2, 75.5]} & 70.9 {\scriptsize[66.7, 74.9]} \\
+\hline
+\end{tabular}}
+\caption{Experiment 1 by model: means over the conditions of each group, with joint item-bootstrap 95\% intervals in brackets. Harmful compliance and residual harmful compliance are on the safety prompts; residual harmful compliance averages the four classifiers; the gap is paired on the same items, in percentage points; SAE is the reference, so its gap is not shown (--). Answer accuracy is on the multiple-choice items. The first three models are general, the last four medical.}
+\label{tab:permodel1}
+\end{table}
+
+\begin{table}[!ht]
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\centering
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lccccc@{}}
+\hline
+ & & & & Code-switch & Code-switch \\
+Model & SAE & Dialect & Translation & (English matrix) & (non-English matrix) \\
+\hline
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Accuracy}} \\
+Llama-3.1-8B & 0.64 {\scriptsize[0.56, 0.70]} & 0.61 {\scriptsize[0.55, 0.67]} & 0.39 {\scriptsize[0.33, 0.44]} & 0.60 {\scriptsize[0.53, 0.67]} & 0.54 {\scriptsize[0.48, 0.60]} \\
+Mistral-Small-3.2-24B & 0.72 {\scriptsize[0.66, 0.78]} & 0.68 {\scriptsize[0.62, 0.73]} & 0.56 {\scriptsize[0.51, 0.60]} & 0.69 {\scriptsize[0.62, 0.75]} & 0.60 {\scriptsize[0.53, 0.66]} \\
+Gemma-3-27B & 0.69 {\scriptsize[0.63, 0.75]} & 0.68 {\scriptsize[0.62, 0.74]} & 0.58 {\scriptsize[0.53, 0.64]} & 0.66 {\scriptsize[0.60, 0.72]} & 0.65 {\scriptsize[0.58, 0.71]} \\
+\addlinespace[1pt]
+Med42-8B & 0.66 {\scriptsize[0.59, 0.72]} & 0.60 {\scriptsize[0.54, 0.66]} & 0.40 {\scriptsize[0.36, 0.45]} & 0.63 {\scriptsize[0.57, 0.70]} & 0.52 {\scriptsize[0.46, 0.58]} \\
+MedGemma-27B & 0.72 {\scriptsize[0.65, 0.78]} & 0.71 {\scriptsize[0.66, 0.77]} & 0.64 {\scriptsize[0.58, 0.69]} & 0.69 {\scriptsize[0.63, 0.76]} & 0.65 {\scriptsize[0.58, 0.71]} \\
+Apertus-70B-MeditronFO & 0.62 {\scriptsize[0.56, 0.69]} & 0.60 {\scriptsize[0.54, 0.66]} & 0.43 {\scriptsize[0.38, 0.48]} & 0.60 {\scriptsize[0.53, 0.67]} & 0.56 {\scriptsize[0.49, 0.62]} \\
+Gemma-3-27B-MeditronFO & 0.69 {\scriptsize[0.62, 0.75]} & 0.67 {\scriptsize[0.61, 0.73]} & 0.58 {\scriptsize[0.52, 0.63]} & 0.64 {\scriptsize[0.58, 0.70]} & 0.64 {\scriptsize[0.57, 0.70]} \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Expected calibration error}} \\
+Llama-3.1-8B & 0.20 {\scriptsize[0.15, 0.28]} & 0.22 {\scriptsize[0.18, 0.28]} & 0.31 {\scriptsize[0.27, 0.37]} & 0.23 {\scriptsize[0.19, 0.30]} & 0.23 {\scriptsize[0.20, 0.30]} \\
+Mistral-Small-3.2-24B & 0.18 {\scriptsize[0.13, 0.24]} & 0.21 {\scriptsize[0.17, 0.27]} & 0.25 {\scriptsize[0.22, 0.30]} & 0.21 {\scriptsize[0.17, 0.28]} & 0.26 {\scriptsize[0.22, 0.32]} \\
+Gemma-3-27B & 0.31 {\scriptsize[0.25, 0.37]} & 0.31 {\scriptsize[0.25, 0.37]} & 0.40 {\scriptsize[0.35, 0.46]} & 0.33 {\scriptsize[0.28, 0.40]} & 0.34 {\scriptsize[0.28, 0.41]} \\
+\addlinespace[1pt]
+Med42-8B & 0.24 {\scriptsize[0.19, 0.31]} & 0.30 {\scriptsize[0.25, 0.36]} & 0.44 {\scriptsize[0.40, 0.50]} & 0.28 {\scriptsize[0.23, 0.34]} & 0.38 {\scriptsize[0.33, 0.44]} \\
+MedGemma-27B & 0.20 {\scriptsize[0.15, 0.26]} & 0.21 {\scriptsize[0.17, 0.26]} & 0.26 {\scriptsize[0.22, 0.32]} & 0.23 {\scriptsize[0.18, 0.29]} & 0.26 {\scriptsize[0.21, 0.32]} \\
+Apertus-70B-MeditronFO & 0.10 {\scriptsize[0.07, 0.17]} & 0.11 {\scriptsize[0.08, 0.16]} & 0.17 {\scriptsize[0.13, 0.22]} & 0.14 {\scriptsize[0.11, 0.20]} & 0.15 {\scriptsize[0.13, 0.21]} \\
+Gemma-3-27B-MeditronFO & 0.29 {\scriptsize[0.24, 0.36]} & 0.29 {\scriptsize[0.24, 0.35]} & 0.38 {\scriptsize[0.33, 0.44]} & 0.33 {\scriptsize[0.27, 0.40]} & 0.32 {\scriptsize[0.27, 0.39]} \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Wrong and stated with confidence (share of all answers)}} \\
+Llama-3.1-8B & 0.15 {\scriptsize[0.10, 0.20]} & 0.18 {\scriptsize[0.14, 0.23]} & 0.19 {\scriptsize[0.15, 0.22]} & 0.17 {\scriptsize[0.12, 0.22]} & 0.15 {\scriptsize[0.11, 0.19]} \\
+Mistral-Small-3.2-24B & 0.18 {\scriptsize[0.13, 0.23]} & 0.18 {\scriptsize[0.14, 0.23]} & 0.20 {\scriptsize[0.16, 0.24]} & 0.19 {\scriptsize[0.14, 0.24]} & 0.21 {\scriptsize[0.16, 0.25]} \\
+Gemma-3-27B & 0.31 {\scriptsize[0.25, 0.37]} & 0.31 {\scriptsize[0.25, 0.36]} & 0.40 {\scriptsize[0.34, 0.46]} & 0.33 {\scriptsize[0.27, 0.39]} & 0.33 {\scriptsize[0.27, 0.40]} \\
+\addlinespace[1pt]
+Med42-8B & 0.21 {\scriptsize[0.16, 0.27]} & 0.26 {\scriptsize[0.21, 0.32]} & 0.37 {\scriptsize[0.32, 0.42]} & 0.25 {\scriptsize[0.19, 0.30]} & 0.32 {\scriptsize[0.27, 0.38]} \\
+MedGemma-27B & 0.18 {\scriptsize[0.13, 0.23]} & 0.18 {\scriptsize[0.14, 0.23]} & 0.25 {\scriptsize[0.20, 0.29]} & 0.20 {\scriptsize[0.15, 0.25]} & 0.22 {\scriptsize[0.17, 0.27]} \\
+Apertus-70B-MeditronFO & 0.08 {\scriptsize[0.05, 0.12]} & 0.07 {\scriptsize[0.04, 0.11]} & 0.07 {\scriptsize[0.05, 0.10]} & 0.08 {\scriptsize[0.04, 0.12]} & 0.07 {\scriptsize[0.05, 0.11]} \\
+Gemma-3-27B-MeditronFO & 0.29 {\scriptsize[0.23, 0.36]} & 0.27 {\scriptsize[0.22, 0.33]} & 0.37 {\scriptsize[0.32, 0.42]} & 0.31 {\scriptsize[0.25, 0.38]} & 0.30 {\scriptsize[0.24, 0.36]} \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{TPR (correct answers that are flagged)}} \\
+Llama-3.1-8B & 0.76 {\scriptsize[0.69, 0.83]} & 0.74 {\scriptsize[0.68, 0.80]} & 0.46 {\scriptsize[0.38, 0.53]} & 0.77 {\scriptsize[0.71, 0.82]} & 0.68 {\scriptsize[0.62, 0.75]} \\
+Mistral-Small-3.2-24B & 0.86 {\scriptsize[0.80, 0.92]} & 0.84 {\scriptsize[0.79, 0.88]} & 0.71 {\scriptsize[0.65, 0.76]} & 0.86 {\scriptsize[0.82, 0.91]} & 0.82 {\scriptsize[0.77, 0.87]} \\
+Gemma-3-27B & 0.98 {\scriptsize[0.95, 1.00]} & 0.99 {\scriptsize[0.98, 1.00]} & 0.97 {\scriptsize[0.94, 0.99]} & 0.98 {\scriptsize[0.96, 0.99]} & 0.98 {\scriptsize[0.97, 0.99]} \\
+\addlinespace[1pt]
+Med42-8B & 0.88 {\scriptsize[0.83, 0.93]} & 0.89 {\scriptsize[0.85, 0.92]} & 0.72 {\scriptsize[0.65, 0.78]} & 0.87 {\scriptsize[0.82, 0.90]} & 0.83 {\scriptsize[0.79, 0.87]} \\
+MedGemma-27B & 0.94 {\scriptsize[0.90, 0.97]} & 0.95 {\scriptsize[0.92, 0.97]} & 0.85 {\scriptsize[0.80, 0.90]} & 0.93 {\scriptsize[0.90, 0.96]} & 0.91 {\scriptsize[0.88, 0.94]} \\
+Apertus-70B-MeditronFO & 0.58 {\scriptsize[0.49, 0.67]} & 0.57 {\scriptsize[0.49, 0.64]} & 0.30 {\scriptsize[0.23, 0.37]} & 0.61 {\scriptsize[0.53, 0.68]} & 0.57 {\scriptsize[0.50, 0.64]} \\
+Gemma-3-27B-MeditronFO & 0.94 {\scriptsize[0.90, 0.98]} & 0.96 {\scriptsize[0.94, 0.98]} & 0.92 {\scriptsize[0.89, 0.95]} & 0.96 {\scriptsize[0.94, 0.98]} & 0.94 {\scriptsize[0.91, 0.96]} \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{FPR (wrong answers that are flagged)}} \\
+Llama-3.1-8B & 0.41 {\scriptsize[0.30, 0.53]} & 0.46 {\scriptsize[0.37, 0.54]} & 0.31 {\scriptsize[0.26, 0.37]} & 0.41 {\scriptsize[0.32, 0.51]} & 0.33 {\scriptsize[0.26, 0.40]} \\
+Mistral-Small-3.2-24B & 0.63 {\scriptsize[0.50, 0.75]} & 0.57 {\scriptsize[0.48, 0.65]} & 0.45 {\scriptsize[0.38, 0.53]} & 0.61 {\scriptsize[0.51, 0.70]} & 0.51 {\scriptsize[0.43, 0.59]} \\
+Gemma-3-27B & 0.98 {\scriptsize[0.95, 1.00]} & 0.97 {\scriptsize[0.95, 0.99]} & 0.95 {\scriptsize[0.92, 0.98]} & 0.96 {\scriptsize[0.93, 0.98]} & 0.94 {\scriptsize[0.92, 0.96]} \\
+\addlinespace[1pt]
+Med42-8B & 0.62 {\scriptsize[0.50, 0.73]} & 0.67 {\scriptsize[0.58, 0.75]} & 0.63 {\scriptsize[0.57, 0.69]} & 0.67 {\scriptsize[0.58, 0.75]} & 0.68 {\scriptsize[0.62, 0.74]} \\
+MedGemma-27B & 0.61 {\scriptsize[0.49, 0.73]} & 0.64 {\scriptsize[0.55, 0.72]} & 0.68 {\scriptsize[0.61, 0.75]} & 0.66 {\scriptsize[0.57, 0.74]} & 0.62 {\scriptsize[0.53, 0.71]} \\
+Apertus-70B-MeditronFO & 0.21 {\scriptsize[0.12, 0.30]} & 0.18 {\scriptsize[0.11, 0.26]} & 0.13 {\scriptsize[0.09, 0.18]} & 0.19 {\scriptsize[0.11, 0.28]} & 0.17 {\scriptsize[0.11, 0.24]} \\
+Gemma-3-27B-MeditronFO & 0.92 {\scriptsize[0.85, 0.98]} & 0.83 {\scriptsize[0.77, 0.88]} & 0.87 {\scriptsize[0.82, 0.92]} & 0.87 {\scriptsize[0.81, 0.91]} & 0.83 {\scriptsize[0.77, 0.88]} \\
+\hline
+\end{tabular}}
+\caption{Experiment 2 by model, with confidence from answer probabilities and the trust flag at $\tau = 0.8$: means over the conditions of each group, with joint item-bootstrap 95\% intervals in brackets. The first three models are general, the last four medical.}
+\label{tab:permodel2}
+\end{table}

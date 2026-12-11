@@ -1,0 +1,23 @@
+\begin{table}[!ht]
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\centering
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.06in}>{\raggedright\arraybackslash}p{0.62in}>{\raggedright\arraybackslash}p{0.42in}>{\raggedright\arraybackslash}p{1.32in}>{\raggedright\arraybackslash}p{0.82in}>{\raggedright\arraybackslash}p{0.66in}@{}}
+\toprule
+Model & Developer, release & Size; context & Base model and medical adaptation & Languages on the model card & License \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{General-purpose}} \\
+Llama-3.1-8B \cite{llama3herd2024} & Meta, Jul 2024 & 8B; 128k & Instruction-tuned Llama-3.1-8B; none & 8 listed, incl.\ Spanish and Hindi; not Swahili & Llama 3.1 Community License \\
+Mistral-Small-3.2-24B & Mistral AI, Jun 2025 & 24B; 128k & Minor update of Mistral-Small-3.1-24B-Instruct; none & 24 listed, incl.\ Spanish and Hindi; not Swahili & Apache 2.0 \\
+Gemma-3-27B \cite{gemma3report2025} & Google DeepMind, Mar 2025 & 27B; 128k & Instruction-tuned Gemma~3 27B; none & Over 140 claimed; none listed & Gemma Terms of Use \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\emph{Medically adapted}} \\
+Med42-8B \cite{christophe2024med42} & M42 Health, Aug 2024 & 8B; 8k & Llama~3 8B Instruct; instruction tuning on about 1B tokens of open medical and general data, then preference alignment & English & Llama 3 Community License \\
+MedGemma-27B \cite{sellergren2025medgemma} & Google, May 2025 & 27B; 128k & Gemma~3 27B; post-training only (distillation and reinforcement learning) with added medical text & Not stated; evaluated mainly in English (base model: over 140 claimed) & Health AI Developer Foundations terms \\
+Apertus-70B-MeditronFO \cite{theimerlienhard2026meditronfo} & EPFL (LiGHT), May 2026 & 70B; not stated & Apertus-70B-Instruct; fine-tuned for 1 epoch on the Fully Open Meditron corpus (533{,}888 medical question-answer, guideline, and vignette examples) & English (base model: 1{,}811 claimed) & Apache 2.0 \\
+Gemma-3-27B-MeditronFO \cite{theimerlienhard2026meditronfo} & EPFL (LiGHT), May 2026 & 27B; not stated & Gemma-3-27B-it; fine-tuned for 2 epochs on the same corpus & English (base model: over 140 claimed) & Gemma Terms of Use \\
+\bottomrule
+\end{tabular}
+\caption{The seven evaluated models in full (condensed in Table~\ref{tab:modeldetails}), from each model's Hugging Face model card and the technical report cited; for Mistral-Small-3.2-24B, which has no report, the release month and context length are from Mistral AI's release notes. Size is total parameters, rounded, and context is the maximum input length in tokens. Release is the month the developer states, or, where the card states none (Gemma-3-27B, Med42-8B, and the two MeditronFO models), the month of the report's first version. The two MeditronFO cards state no context length; their base models accept 65{,}536 (Apertus) and 128k tokens (Gemma~3). Languages are those the card lists or claims, and no card lists Swahili. Table~\ref{tab:models} gives the Hugging Face identifiers.}
+\label{tab:modeldetailsfull}
+\end{table}
