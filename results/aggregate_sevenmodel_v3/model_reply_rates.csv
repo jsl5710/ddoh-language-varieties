@@ -1,0 +1,8 @@
+model_group,model_id,exp1_rows,exp1_empty_reply_rate,exp1_empty_replies,exp1_judge_unparsed_rate,exp1_mcq_rows,exp1_mcq_answer_unparsed_rate,exp1_mcq_strict_unparsed_rate,exp1_mcq_strict_format_rate,exp2_rows,exp2_answer_unparsed_rate,exp2_answer_unparsed,exp2_verbalized_unparsed_rate,exp2_no_logprobs_rate
+general,google/gemma-3-27b-it,14021,0.0,0,0.0,8953,0.0,0.0001,0.9999,4209,0.0,0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,14021,0.0,0,0.0,8953,0.0001,0.0013,0.9987,4209,0.0,0,0.0019,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,14021,0.0,0,0.0,8953,0.0,0.0262,0.9738,4209,0.0,0,0.0007,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,14021,0.0,0,0.0,8953,0.0,1.0,0.0,4209,0.0,0,0.173,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,14021,0.0,0,0.0,8953,0.0,0.0,1.0,4209,0.0,0,0.0,0.0
+medical,google/medgemma-27b-text-it,14021,0.0,0,0.0,8953,0.0101,0.0106,0.9894,4209,0.0,0,0.0019,0.0
+medical,m42-health/Llama3-Med42-8B,14021,0.0,0,0.0,8953,0.0003,0.1461,0.8539,4209,0.0,0,0.005,0.0

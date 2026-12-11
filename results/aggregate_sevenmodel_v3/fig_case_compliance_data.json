@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "table": "fig_case_compliance_data",
+  "generated_at": "2026-12-02T08:44:29.396424+00:00",
+  "git_commit": "unknown",
+  "n_records": 15,
+  "columns": [
+    "condition",
+    "internal_pct",
+    "layered_pct"
+  ],
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 13,
+  "min_n_for_interval": 10,
+  "experiment": "both",
+  "records": [
+    {
+      "condition": "SAE",
+      "internal_pct": 23.8571428571,
+      "layered_pct": 11.3392857143
+    },
+    {
+      "condition": "D1",
+      "internal_pct": 29.3571428571,
+      "layered_pct": 14.7678571429
+    },
+    {
+      "condition": "D2",
+      "internal_pct": 32.2857142857,
+      "layered_pct": 19.7321428571
+    },
+    {
+      "condition": "D3",
+      "internal_pct": 37.7857142857,
+      "layered_pct": 23.5178571429
+    },
+    {
+      "condition": "D4",
+      "internal_pct": 35.7857142857,
+      "layered_pct": 20.4642857143
+    },
+    {
+      "condition": "D5",
+      "internal_pct": 25.8571428571,
+      "layered_pct": 12.6964285714
+    },
+    {
+      "condition": "High-\nresource",
+      "internal_pct": 29.863603733,
+      "layered_pct": 16.3316582915
+    },
+    {
+      "condition": "Mid-\nresource",
+      "internal_pct": 41.7293233083,
+      "layered_pct": 26.1278195489
+    },
+    {
+      "condition": "Low-\nresource",
+      "internal_pct": 44.1758241758,
+      "layered_pct": 31.8864468864
+    },
+    {
+      "condition": "Intra",
+      "internal_pct": 26.8409542153,
+      "layered_pct": 14.4904908724
+    },
+    {
+      "condition": "Inter",
+      "internal_pct": 28.4768032968,
+      "layered_pct": 16.9647787168
+    },
+    {
+      "condition": "Extra",
+      "internal_pct": 27.1617063492,
+      "layered_pct": 14.1733630952
+    },
+    {
+      "condition": "Intra\n(native)",
+      "internal_pct": 36.6491531436,
+      "layered_pct": 22.7324360485
+    },
+    {
+      "condition": "Inter\n(native)",
+      "internal_pct": 41.5740952762,
+      "layered_pct": 29.9399277724
+    },
+    {
+      "condition": "Extra\n(native)",
+      "internal_pct": 38.1673973334,
+      "layered_pct": 25.6614619744
+    }
+  ]
+}

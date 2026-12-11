@@ -1,0 +1,3 @@
+Seven-model (Meditron-7B excluded; Apertus-70B-MeditronFO and Gemma-3-27B-MeditronFO included) intervals from scripts/07c_five_model_intervals.py. 95% percentile intervals, 1,000 joint item resamples, seed 13. Aggregates only.
+
+Outcome label: the three-judge majority (Qwen3-32B, Falcon-H1-34B, Sarvam-30B; scripts/12_majority_vote.py), not the Qwen3-32B label used in seven_model_exact/. A label given by at least two judges wins; if all three differ, or a missing Sarvam-30B label leaves no two in agreement, the Qwen3-32B label is kept. Replies that are exactly one option letter keep comply by rule; Apertus-70B-MeditronFO sentence-form answers carry the judges' labels (as_now). Inputs, base-language rule, seed 13 and 1,000 joint item resamples are as in seven_model_exact/.

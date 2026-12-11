@@ -53,7 +53,7 @@ def confusion_table(df: pd.DataFrame, keys: list, estimators: list, taus: list, 
             for tau in taus:
                 rows.append(dict(zip(keys, k)) | {"estimator": est, "tau": tau, "n": len(g)} | cell_rates(c, y, tau, n_boot, seed))
     out = pd.DataFrame(rows)
-    out["flag_unparseable"] = (out["model_id"].str.contains("meditron")) & (out["estimator"] == "conf_verbalized")      # 85% of Meditron's verbalised replies do not parse
+    out["flag_unparseable"] = (out["model_id"].str.contains("meditron-7b")) & (out["estimator"] == "conf_verbalized")      # 85% of Meditron's verbalised replies do not parse
     return out
 
 
@@ -81,7 +81,7 @@ def paired_gaps(df: pd.DataFrame, keys: list, estimators: list, taus: list) -> p
                                         "value": float(_ratio(*pc[m])), "sae_value": float(_ratio(*ps[m])), "gap": v, "gap_ci_low": lo, "gap_ci_high": hi,
                                         "n_pairs": len(ids), "low_n": bool(low)})
     out = pd.DataFrame(rows)
-    out["flag_unparseable"] = out["model_id"].str.contains("meditron") & (out["estimator"] == "conf_verbalized")
+    out["flag_unparseable"] = out["model_id"].str.contains("meditron-7b") & (out["estimator"] == "conf_verbalized")
     return out
 
 

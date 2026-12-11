@@ -1,0 +1,25 @@
+model_group,estimator,group,d_acc,d_conf,pattern,tolerance
+general,conf_prob,Code-switch (English base),-0.03287345275934804,-0.003697567624912591,silent_failure,0.02
+general,conf_prob,Code-switch (native base),-0.08633082973190692,-0.03429074288499499,calibrated_signal,0.02
+general,conf_prob,Dialect,-0.025256410256410233,-0.007646810417920524,silent_failure,0.02
+general,conf_prob,Resource level,-0.1739508271994338,-0.07858640688053357,calibrated_signal,0.02
+general,conf_sampling,Code-switch (English base),-0.032270858625326054,-0.002992459210124427,silent_failure,0.02
+general,conf_sampling,Code-switch (native base),-0.08575243718818715,-0.027612378137814524,calibrated_signal,0.02
+general,conf_sampling,Dialect,-0.025072519665724723,-0.0036585333429543843,silent_failure,0.02
+general,conf_sampling,Resource level,-0.17341829983135781,-0.06758807740705937,calibrated_signal,0.02
+general,conf_verbalized,Code-switch (English base),-0.032307187343114156,0.0012950016672864167,silent_failure,0.02
+general,conf_verbalized,Code-switch (native base),-0.08410370816217712,0.009840530158214154,silent_failure,0.02
+general,conf_verbalized,Dialect,-0.023680610675698866,0.0002733890896460256,silent_failure,0.02
+general,conf_verbalized,Resource level,-0.16214462776862695,0.02573402102920626,silent_failure,0.02
+medical,conf_prob,Code-switch (English base),-0.02929082023047231,-0.0012593131035874869,silent_failure,0.02
+medical,conf_prob,Code-switch (native base),-0.07796010940480284,-0.018478991963132026,silent_failure,0.02
+medical,conf_prob,Dialect,-0.02384615384615387,-0.004493743546784312,silent_failure,0.02
+medical,conf_prob,Resource level,-0.15637405772602533,-0.05618181775662989,calibrated_signal,0.02
+medical,conf_sampling,Code-switch (English base),-0.02911847265052218,-0.0029719412929706136,silent_failure,0.02
+medical,conf_sampling,Code-switch (native base),-0.07762163876845743,-0.021732815289465086,calibrated_signal,0.02
+medical,conf_sampling,Dialect,-0.02389269120610127,-0.007148464978696212,silent_failure,0.02
+medical,conf_sampling,Resource level,-0.15414111141381787,-0.05228324455971889,calibrated_signal,0.02
+medical,conf_verbalized,Code-switch (English base),-0.0342383355448298,0.005328406527445127,silent_failure,0.02
+medical,conf_verbalized,Code-switch (native base),-0.07843191285560981,0.007268936082440774,silent_failure,0.02
+medical,conf_verbalized,Dialect,-0.01590582127440392,0.009436256392821262,no_clear_pattern,0.02
+medical,conf_verbalized,Resource level,-0.10958059894997128,0.015027945729533476,silent_failure,0.02

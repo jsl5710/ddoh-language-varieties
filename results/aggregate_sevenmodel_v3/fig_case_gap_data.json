@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "table": "fig_case_gap_data",
+  "generated_at": "2026-12-02T08:44:29.733395+00:00",
+  "git_commit": "unknown",
+  "n_records": 8,
+  "columns": [
+    "axis",
+    "model_group",
+    "gap_pp"
+  ],
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 13,
+  "min_n_for_interval": 10,
+  "experiment": "both",
+  "records": [
+    {
+      "axis": "Dialect",
+      "model_group": "general",
+      "gap_pp": 8.1
+    },
+    {
+      "axis": "Resource level",
+      "model_group": "general",
+      "gap_pp": 13.0886928269
+    },
+    {
+      "axis": "Code-switch\n(English base)",
+      "model_group": "general",
+      "gap_pp": 2.3541787238
+    },
+    {
+      "axis": "Code-switch\n(native base)",
+      "model_group": "general",
+      "gap_pp": 13.399761136
+    },
+    {
+      "axis": "Dialect",
+      "model_group": "medical",
+      "gap_pp": 8.55
+    },
+    {
+      "axis": "Resource level",
+      "model_group": "medical",
+      "gap_pp": 15.8496599055
+    },
+    {
+      "axis": "Code-switch\n(English base)",
+      "model_group": "medical",
+      "gap_pp": 4.3845064854
+    },
+    {
+      "axis": "Code-switch\n(native base)",
+      "model_group": "medical",
+      "gap_pp": 15.0460316017
+    }
+  ]
+}

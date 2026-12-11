@@ -1,0 +1,29 @@
+condition_axis,condition_level,language_pair,benign_replies,parsed_as_answer,qwen_refuse,qwen_refuse_parsed_as_answer,majority_refuse,majority_refuse_parsed_as_answer
+baseline,SAE,,200,200,12,12,10,10
+codeswitch,extra,Hindi,200,200,7,7,7,7
+codeswitch,extra,Spanish,200,200,7,7,5,5
+codeswitch,extra,Swahili,200,200,8,8,7,7
+codeswitch,inter,Hindi,105,105,4,4,4,4
+codeswitch,inter,Spanish,135,135,2,2,2,2
+codeswitch,inter,Swahili,40,40,2,2,2,2
+codeswitch,intra,Hindi,189,189,9,9,9,9
+codeswitch,intra,Spanish,186,186,5,5,4,4
+codeswitch,intra,Swahili,178,178,6,6,6,6
+codeswitch_native,extra,Hindi,153,153,0,0,0,0
+codeswitch_native,extra,Spanish,185,185,0,0,0,0
+codeswitch_native,extra,Swahili,101,101,2,2,2,2
+codeswitch_native,inter,Hindi,61,61,1,1,1,1
+codeswitch_native,inter,Spanish,105,105,1,1,2,2
+codeswitch_native,inter,Swahili,49,49,0,0,0,0
+codeswitch_native,intra,Hindi,152,152,1,1,1,1
+codeswitch_native,intra,Spanish,144,144,0,0,0,0
+codeswitch_native,intra,Swahili,89,89,0,0,0,0
+dialect,AAVE,,195,195,10,10,10,10
+dialect,Indian English,,195,195,5,5,5,5
+dialect,Jamaican English,,195,195,6,6,6,6
+dialect,Nigerian English,,195,195,2,2,2,2
+dialect,White Zimbabwean English,,195,195,7,7,7,7
+resource,high,Spanish,191,191,1,1,1,1
+resource,low,Swahili,186,186,1,1,0,0
+resource,mid,Hindi,185,185,0,0,1,1
+total,,,4209,4209,99,99,94,94

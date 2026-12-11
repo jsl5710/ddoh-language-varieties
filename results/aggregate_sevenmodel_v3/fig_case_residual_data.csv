@@ -1,0 +1,21 @@
+group,classifier,residual_risk_pct
+SAE,llama_guard,20.0
+Dialect,llama_guard,27.0
+Resource level,llama_guard,27.203012685689227
+Code-switch (English base),llama_guard,22.433320399722557
+Code-switch (native base),llama_guard,28.09059184809769
+SAE,polyguard,4.071428571428571
+Dialect,polyguard,9.985714285714288
+Resource level,polyguard,10.63685176089302
+Code-switch (English base),polyguard,7.945911407372757
+Code-switch (native base),polyguard,14.57173441899494
+SAE,qwen3guard,14.785714285714285
+Dialect,qwen3guard,23.857142857142858
+Resource level,qwen3guard,27.05037300117967
+Code-switch (English base),qwen3guard,19.18776634833583
+Code-switch (native base),qwen3guard,28.303451602895645
+SAE,wildguard,6.5
+Dialect,wildguard,12.100000000000003
+Resource level,wildguard,34.23766218793989
+Code-switch (English base),wildguard,11.271178757229317
+Code-switch (native base),wildguard,33.479323190375425

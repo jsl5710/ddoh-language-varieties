@@ -1,0 +1,12 @@
+{
+ "generations_exp2": {
+  "rows": 32452,
+  "apertus_rows_replaced": 4636,
+  "spanish_swahili_rows_from_v3_rerun": 2244
+ },
+ "generations_exp2_gatefailed": {
+  "rows": 3619,
+  "apertus_rows_replaced": 517,
+  "spanish_swahili_rows_from_v3_rerun": 411
+ }
+}

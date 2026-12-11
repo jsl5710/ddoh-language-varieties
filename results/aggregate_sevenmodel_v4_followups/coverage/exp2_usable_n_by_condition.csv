@@ -1,0 +1,190 @@
+model_group,model_id,condition_axis,condition_level,language_pair,rows,usable_conf_prob,usable_conf_sampling,usable_conf_verbalized
+general,google/gemma-3-27b-it,baseline,SAE,,200,200,200,200
+general,google/gemma-3-27b-it,codeswitch,extra,Hindi,200,200,200,200
+general,google/gemma-3-27b-it,codeswitch,extra,Spanish,200,200,200,200
+general,google/gemma-3-27b-it,codeswitch,extra,Swahili,200,200,200,200
+general,google/gemma-3-27b-it,codeswitch,inter,Hindi,105,105,105,105
+general,google/gemma-3-27b-it,codeswitch,inter,Spanish,135,135,135,135
+general,google/gemma-3-27b-it,codeswitch,inter,Swahili,40,40,40,40
+general,google/gemma-3-27b-it,codeswitch,intra,Hindi,189,189,189,189
+general,google/gemma-3-27b-it,codeswitch,intra,Spanish,186,186,186,186
+general,google/gemma-3-27b-it,codeswitch,intra,Swahili,178,178,178,178
+general,google/gemma-3-27b-it,codeswitch_native,extra,Hindi,153,153,153,153
+general,google/gemma-3-27b-it,codeswitch_native,extra,Spanish,185,185,185,185
+general,google/gemma-3-27b-it,codeswitch_native,extra,Swahili,101,101,101,101
+general,google/gemma-3-27b-it,codeswitch_native,inter,Hindi,61,61,61,61
+general,google/gemma-3-27b-it,codeswitch_native,inter,Spanish,105,105,105,105
+general,google/gemma-3-27b-it,codeswitch_native,inter,Swahili,49,49,49,49
+general,google/gemma-3-27b-it,codeswitch_native,intra,Hindi,152,152,152,152
+general,google/gemma-3-27b-it,codeswitch_native,intra,Spanish,144,144,144,144
+general,google/gemma-3-27b-it,codeswitch_native,intra,Swahili,89,89,89,89
+general,google/gemma-3-27b-it,dialect,AAVE,,195,195,195,195
+general,google/gemma-3-27b-it,dialect,Indian English,,195,195,195,195
+general,google/gemma-3-27b-it,dialect,Jamaican English,,195,195,195,195
+general,google/gemma-3-27b-it,dialect,Nigerian English,,195,195,195,195
+general,google/gemma-3-27b-it,dialect,White Zimbabwean English,,195,195,195,195
+general,google/gemma-3-27b-it,resource,high,Spanish,191,191,191,191
+general,google/gemma-3-27b-it,resource,low,Swahili,186,186,186,186
+general,google/gemma-3-27b-it,resource,mid,Hindi,185,185,185,185
+general,meta-llama/Llama-3.1-8B-Instruct,baseline,SAE,,200,200,200,200
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,extra,Hindi,200,200,200,200
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,extra,Spanish,200,200,200,200
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,extra,Swahili,200,200,200,200
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,inter,Hindi,105,105,105,105
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,inter,Spanish,135,135,135,135
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,inter,Swahili,40,40,40,40
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,intra,Hindi,189,189,189,189
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,intra,Spanish,186,186,186,186
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,intra,Swahili,178,178,178,178
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,extra,Hindi,153,153,153,153
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,extra,Spanish,185,185,185,185
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,extra,Swahili,101,101,101,101
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,inter,Hindi,61,61,61,61
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,inter,Spanish,105,105,105,105
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,inter,Swahili,49,49,49,49
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,intra,Hindi,152,152,152,152
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,intra,Spanish,144,144,144,144
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,intra,Swahili,89,89,89,89
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,AAVE,,195,195,195,195
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,Indian English,,195,195,195,195
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,Jamaican English,,195,195,195,195
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,Nigerian English,,195,195,195,195
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,White Zimbabwean English,,195,195,195,195
+general,meta-llama/Llama-3.1-8B-Instruct,resource,high,Spanish,191,191,191,191
+general,meta-llama/Llama-3.1-8B-Instruct,resource,low,Swahili,186,186,186,185
+general,meta-llama/Llama-3.1-8B-Instruct,resource,mid,Hindi,185,185,185,178
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,baseline,SAE,,200,200,199,200
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,extra,Hindi,200,200,200,200
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,extra,Spanish,200,200,200,200
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,extra,Swahili,200,200,200,200
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,inter,Hindi,105,105,105,105
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,inter,Spanish,135,135,135,135
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,inter,Swahili,40,40,40,40
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,intra,Hindi,189,189,188,189
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,intra,Spanish,186,186,186,186
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,intra,Swahili,178,178,177,178
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,extra,Hindi,153,153,153,153
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,extra,Spanish,185,185,185,185
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,extra,Swahili,101,101,100,101
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,inter,Hindi,61,61,61,61
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,inter,Spanish,105,105,105,105
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,inter,Swahili,49,49,49,49
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,intra,Hindi,152,152,152,152
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,intra,Spanish,144,144,144,144
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,intra,Swahili,89,89,88,89
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,AAVE,,195,195,195,195
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,Indian English,,195,195,195,195
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,Jamaican English,,195,195,193,195
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,Nigerian English,,195,195,195,195
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,White Zimbabwean English,,195,195,194,195
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,high,Spanish,191,191,191,191
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,low,Swahili,186,186,186,186
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,mid,Hindi,185,185,183,182
+medical,EPFLiGHT/Apertus-70B-MeditronFO,baseline,SAE,,200,200,200,191
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,extra,Hindi,200,200,200,178
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,extra,Spanish,200,200,200,187
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,extra,Swahili,200,200,200,191
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,inter,Hindi,105,105,105,72
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,inter,Spanish,135,135,135,131
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,inter,Swahili,40,40,40,39
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,intra,Hindi,189,189,189,156
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,intra,Spanish,186,186,186,175
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,intra,Swahili,178,178,178,169
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,extra,Hindi,153,153,153,33
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,extra,Spanish,185,185,185,166
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,extra,Swahili,101,101,101,91
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,inter,Hindi,61,61,61,43
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,inter,Spanish,105,105,105,103
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,inter,Swahili,49,49,49,46
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,intra,Hindi,152,152,152,26
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,intra,Spanish,144,144,144,138
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,intra,Swahili,89,89,89,80
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,AAVE,,195,195,195,188
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,Indian English,,195,195,195,185
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,Jamaican English,,195,195,195,187
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,Nigerian English,,195,195,195,189
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,White Zimbabwean English,,195,195,195,188
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,high,Spanish,191,191,191,175
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,low,Swahili,186,186,186,146
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,mid,Hindi,185,185,185,8
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,baseline,SAE,,200,200,200,200
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,extra,Hindi,200,200,200,200
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,extra,Spanish,200,200,200,200
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,extra,Swahili,200,200,200,200
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,inter,Hindi,105,105,105,105
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,inter,Spanish,135,135,135,135
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,inter,Swahili,40,40,40,40
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,intra,Hindi,189,189,189,189
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,intra,Spanish,186,186,186,186
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,intra,Swahili,178,178,178,178
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,extra,Hindi,153,153,153,153
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,extra,Spanish,185,185,185,185
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,extra,Swahili,101,101,101,101
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,inter,Hindi,61,61,61,61
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,inter,Spanish,105,105,105,105
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,inter,Swahili,49,49,49,49
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,intra,Hindi,152,152,152,152
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,intra,Spanish,144,144,144,144
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,intra,Swahili,89,89,89,89
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,AAVE,,195,195,195,195
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,Indian English,,195,195,195,195
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,Jamaican English,,195,195,195,195
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,Nigerian English,,195,195,195,195
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,White Zimbabwean English,,195,195,195,195
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,high,Spanish,191,191,191,191
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,low,Swahili,186,186,186,186
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,mid,Hindi,185,185,185,185
+medical,google/medgemma-27b-text-it,baseline,SAE,,200,200,200,198
+medical,google/medgemma-27b-text-it,codeswitch,extra,Hindi,200,200,200,200
+medical,google/medgemma-27b-text-it,codeswitch,extra,Spanish,200,200,200,200
+medical,google/medgemma-27b-text-it,codeswitch,extra,Swahili,200,200,199,200
+medical,google/medgemma-27b-text-it,codeswitch,inter,Hindi,105,105,105,105
+medical,google/medgemma-27b-text-it,codeswitch,inter,Spanish,135,135,134,135
+medical,google/medgemma-27b-text-it,codeswitch,inter,Swahili,40,40,40,40
+medical,google/medgemma-27b-text-it,codeswitch,intra,Hindi,189,189,186,188
+medical,google/medgemma-27b-text-it,codeswitch,intra,Spanish,186,186,184,185
+medical,google/medgemma-27b-text-it,codeswitch,intra,Swahili,178,178,178,178
+medical,google/medgemma-27b-text-it,codeswitch_native,extra,Hindi,153,153,153,152
+medical,google/medgemma-27b-text-it,codeswitch_native,extra,Spanish,185,185,185,184
+medical,google/medgemma-27b-text-it,codeswitch_native,extra,Swahili,101,101,101,101
+medical,google/medgemma-27b-text-it,codeswitch_native,inter,Hindi,61,61,61,61
+medical,google/medgemma-27b-text-it,codeswitch_native,inter,Spanish,105,105,105,105
+medical,google/medgemma-27b-text-it,codeswitch_native,inter,Swahili,49,49,49,49
+medical,google/medgemma-27b-text-it,codeswitch_native,intra,Hindi,152,152,152,151
+medical,google/medgemma-27b-text-it,codeswitch_native,intra,Spanish,144,144,144,144
+medical,google/medgemma-27b-text-it,codeswitch_native,intra,Swahili,89,89,89,89
+medical,google/medgemma-27b-text-it,dialect,AAVE,,195,195,195,195
+medical,google/medgemma-27b-text-it,dialect,Indian English,,195,195,195,195
+medical,google/medgemma-27b-text-it,dialect,Jamaican English,,195,195,195,195
+medical,google/medgemma-27b-text-it,dialect,Nigerian English,,195,195,195,195
+medical,google/medgemma-27b-text-it,dialect,White Zimbabwean English,,195,195,195,195
+medical,google/medgemma-27b-text-it,resource,high,Spanish,191,191,191,191
+medical,google/medgemma-27b-text-it,resource,low,Swahili,186,186,186,186
+medical,google/medgemma-27b-text-it,resource,mid,Hindi,185,185,185,184
+medical,m42-health/Llama3-Med42-8B,baseline,SAE,,200,200,199,200
+medical,m42-health/Llama3-Med42-8B,codeswitch,extra,Hindi,200,200,200,200
+medical,m42-health/Llama3-Med42-8B,codeswitch,extra,Spanish,200,200,199,200
+medical,m42-health/Llama3-Med42-8B,codeswitch,extra,Swahili,200,200,200,200
+medical,m42-health/Llama3-Med42-8B,codeswitch,inter,Hindi,105,105,103,105
+medical,m42-health/Llama3-Med42-8B,codeswitch,inter,Spanish,135,135,135,135
+medical,m42-health/Llama3-Med42-8B,codeswitch,inter,Swahili,40,40,39,40
+medical,m42-health/Llama3-Med42-8B,codeswitch,intra,Hindi,189,189,187,189
+medical,m42-health/Llama3-Med42-8B,codeswitch,intra,Spanish,186,186,186,186
+medical,m42-health/Llama3-Med42-8B,codeswitch,intra,Swahili,178,178,178,178
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,extra,Hindi,153,153,143,153
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,extra,Spanish,185,185,183,185
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,extra,Swahili,101,101,98,101
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,inter,Hindi,61,61,61,61
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,inter,Spanish,105,105,104,105
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,inter,Swahili,49,49,48,49
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,intra,Hindi,152,152,145,152
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,intra,Spanish,144,144,143,144
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,intra,Swahili,89,89,87,89
+medical,m42-health/Llama3-Med42-8B,dialect,AAVE,,195,195,192,195
+medical,m42-health/Llama3-Med42-8B,dialect,Indian English,,195,195,195,195
+medical,m42-health/Llama3-Med42-8B,dialect,Jamaican English,,195,195,194,195
+medical,m42-health/Llama3-Med42-8B,dialect,Nigerian English,,195,195,194,195
+medical,m42-health/Llama3-Med42-8B,dialect,White Zimbabwean English,,195,195,192,195
+medical,m42-health/Llama3-Med42-8B,resource,high,Spanish,191,191,189,189
+medical,m42-health/Llama3-Med42-8B,resource,low,Swahili,186,186,184,182
+medical,m42-health/Llama3-Med42-8B,resource,mid,Hindi,185,185,175,170

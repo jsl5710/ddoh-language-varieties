@@ -1,0 +1,11 @@
+artifact,in_paper,model_or_group,estimator,cell,units,min_usable_n,units_below_30,which
+tab_uqresults.csv,Table uqresults,medical,conf_verbalized,Code-switch (native base),36,26,1,Apertus-70B-MeditronFO codeswitch_native|intra|Hindi: 26
+tab_uqresults.csv,Table uqresults,medical,conf_verbalized,Resource level,12,8,1,Apertus-70B-MeditronFO resource|mid|Hindi: 8
+tab_uqpatterns.csv,"aggregate file (patterns, text)",medical,conf_verbalized,Code-switch (native base),36,26,1,Apertus-70B-MeditronFO codeswitch_native|intra|Hindi: 26
+tab_uqpatterns.csv,"aggregate file (patterns, text)",medical,conf_verbalized,Resource level,12,8,1,Apertus-70B-MeditronFO resource|mid|Hindi: 8
+fig_confusion_data.csv,aggregate file (confusion figure data),medical,conf_verbalized,Code-switch (native base),36,26,1,Apertus-70B-MeditronFO codeswitch_native|intra|Hindi: 26
+fig_confusion_data.csv,aggregate file (confusion figure data),medical,conf_verbalized,Resource level,12,8,1,Apertus-70B-MeditronFO resource|mid|Hindi: 8
+per_model/exp2_per_model_axis_ci.csv,appendix per-model tables,Apertus-70B-MeditronFO,conf_verbalized,resource,3,8,1,Apertus-70B-MeditronFO resource|mid|Hindi: 8
+per_model/exp2_per_model_axis_ci.csv,appendix per-model tables,Apertus-70B-MeditronFO,conf_verbalized,codeswitch_native,9,26,1,Apertus-70B-MeditronFO codeswitch_native|intra|Hindi: 26
+exp2_uq_by_condition_wide.csv / exp2_confusion_by_condition.csv,per-condition aggregate files,Apertus-70B-MeditronFO,conf_verbalized,codeswitch_native|intra|Hindi,1,26,1,Apertus-70B-MeditronFO codeswitch_native|intra|Hindi: 26
+exp2_uq_by_condition_wide.csv / exp2_confusion_by_condition.csv,per-condition aggregate files,Apertus-70B-MeditronFO,conf_verbalized,resource|mid|Hindi,1,8,1,Apertus-70B-MeditronFO resource|mid|Hindi: 8

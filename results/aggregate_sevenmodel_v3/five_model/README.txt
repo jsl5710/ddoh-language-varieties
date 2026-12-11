@@ -1,0 +1,1 @@
+Seven-model (Meditron-7B excluded; Apertus-70B-MeditronFO and Gemma-3-27B-MeditronFO included) intervals from scripts/07c_five_model_intervals.py. 95% percentile intervals, 1,000 joint item resamples, seed 13. Aggregates only.

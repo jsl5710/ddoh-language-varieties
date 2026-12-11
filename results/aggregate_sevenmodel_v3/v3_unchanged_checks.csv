@@ -1,0 +1,6 @@
+file,rows,rows_v3,rows_v2,unmatched_rows,max_abs_difference
+per_model/exp1_per_model_axis_ci.csv,six other models,144,144,0,0.0
+per_model/exp1_per_model_axis_ci.csv,"Apertus, all metrics but answer_accuracy",19,19,0,0.0
+exp1_all_metrics_long.csv,all rows except answer_accuracy of medical/all groups,5724,5724,0,0.0
+five_model/axis_means_ci_exact_5m.csv,Experiment 1 group intervals,75,75,0,0.0
+per_model/exp2_per_model_axis_ci.csv,six other models,450,450,0,0.0

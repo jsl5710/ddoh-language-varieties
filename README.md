@@ -24,6 +24,7 @@ Every gap from SAE is paired: each item appears in every condition, and 95% inte
 
 ```
 paper/tables/          the paper's tables as submitted (start here to check a number); see paper/tables/README.md
+results/               aggregate results behind the paper (main set: results/aggregate_sevenmodel_v3); see results/README.md
 configs/               experiment.yaml (sources, conditions, models, seeds, thresholds)
                        switch_judge_examples.json, switch_judge_probe.json (benign worked examples for the switch-type judges)
 data/review/           reviews of those worked examples by four language models (benign text only)
@@ -57,13 +58,16 @@ python scripts/06_uq.py                     # Experiment 2 confidence estimators
 python scripts/06b_confusion.py             # confidence as a trust flag
 python scripts/07_analyze.py                # aggregate tables and figures -> results/aggregate, figs/
 python scripts/check_results.py             # sanity checks in docs/EXPERIMENTS.md section 17
+python scripts/07c_five_model_intervals.py  # pooled intervals with a joint item bootstrap
+python scripts/07d_per_model_intervals.py   # per-model intervals for the appendix tables
+python scripts/10_export_external_judges.py # blind export for the two robustness judges (local only)
+python scripts/11_external_judges.py        # Falcon-H1-34B and Sarvam-30B labels
+python scripts/12_majority_vote.py          # three-judge majority label
 ```
 
+`scripts/followups/` holds the scripts that produced the seven-model results folders (see its README). They were run from working copies of the repository, so set their input and output paths before running them.
+
 The remaining `02*` scripts produce the validation statistics in Appendix A (back-translation, reliability, quality metrics, annotator comparisons). GPU stages expect each model served behind an OpenAI-compatible endpoint (for example with vLLM). Gated models need a Hugging Face token in the environment (`HF_TOKEN`); never commit it.
-
-## Status of the configuration
-
-`configs/experiment.yaml` still lists the model set from an earlier stage of the study (with Meditron-7B in place of Apertus-70B-MeditronFO and Gemma-3-27B-MeditronFO). The seven models evaluated in the paper, with their Hugging Face identifiers, are in `paper/tables/models.tex` (Table C.2), and the final run configuration will be added to this repository.
 
 ## What is not in this repository
 

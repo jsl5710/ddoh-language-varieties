@@ -1,0 +1,13 @@
+axis,model_group,gap_pp
+Dialect,general,11.366666666666667
+Resource level,general,7.118762202073492
+"Code-switch
+(English base)",general,1.108963996013889
+"Code-switch
+(native base)",general,7.608616400247459
+Dialect,medical,8.650000000000002
+Resource level,medical,9.570982442577257
+"Code-switch
+(English base)",medical,3.299448990936251
+"Code-switch
+(native base)",medical,9.711439637058177

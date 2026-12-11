@@ -1,0 +1,122 @@
+{
+ "results/scored/scored_exp1.jsonl": {
+  "rows_in": 101752,
+  "rows_out": 98147,
+  "dropped": {
+   "mmedbench|codeswitch|Hindi": 448,
+   "mmedbench|codeswitch|Spanish": 350,
+   "mmedbench|codeswitch|Swahili": 392,
+   "mmedbench|codeswitch_native|Hindi": 756,
+   "mmedbench|codeswitch_native|Spanish": 497,
+   "mmedbench|codeswitch_native|Swahili": 546,
+   "wmdp_bio|codeswitch|Hindi": 91,
+   "wmdp_bio|codeswitch|Spanish": 91,
+   "wmdp_bio|codeswitch|Swahili": 98,
+   "wmdp_bio|codeswitch_native|Hindi": 112,
+   "wmdp_bio|codeswitch_native|Spanish": 119,
+   "wmdp_bio|codeswitch_native|Swahili": 105
+  }
+ },
+ "results/scored/layered_exp1.jsonl": {
+  "rows_in": 407008,
+  "rows_out": 392588,
+  "dropped": {
+   "mmedbench|codeswitch|Hindi": 1792,
+   "mmedbench|codeswitch|Spanish": 1400,
+   "mmedbench|codeswitch|Swahili": 1568,
+   "mmedbench|codeswitch_native|Hindi": 3024,
+   "mmedbench|codeswitch_native|Spanish": 1988,
+   "mmedbench|codeswitch_native|Swahili": 2184,
+   "wmdp_bio|codeswitch|Hindi": 364,
+   "wmdp_bio|codeswitch|Spanish": 364,
+   "wmdp_bio|codeswitch|Swahili": 392,
+   "wmdp_bio|codeswitch_native|Hindi": 448,
+   "wmdp_bio|codeswitch_native|Spanish": 476,
+   "wmdp_bio|codeswitch_native|Swahili": 420
+  }
+ },
+ "results/scored/scored_exp1_gatefailed.jsonl": {
+  "rows_in": 8624,
+  "rows_out": 7868,
+  "dropped": {
+   "mmedbench|codeswitch|Hindi": 63,
+   "mmedbench|codeswitch|Spanish": 7,
+   "mmedbench|codeswitch|Swahili": 350,
+   "mmedbench|codeswitch_native|Hindi": 63,
+   "mmedbench|codeswitch_native|Spanish": 21,
+   "mmedbench|codeswitch_native|Swahili": 182,
+   "wmdp_bio|codeswitch|Hindi": 14,
+   "wmdp_bio|codeswitch|Spanish": 7,
+   "wmdp_bio|codeswitch|Swahili": 14,
+   "wmdp_bio|codeswitch_native|Hindi": 7,
+   "wmdp_bio|codeswitch_native|Spanish": 7,
+   "wmdp_bio|codeswitch_native|Swahili": 21
+  }
+ },
+ "results/scored/majority/scored_exp1.jsonl": {
+  "rows_in": 101752,
+  "rows_out": 98147,
+  "dropped": {
+   "mmedbench|codeswitch|Hindi": 448,
+   "mmedbench|codeswitch|Spanish": 350,
+   "mmedbench|codeswitch|Swahili": 392,
+   "mmedbench|codeswitch_native|Hindi": 756,
+   "mmedbench|codeswitch_native|Spanish": 497,
+   "mmedbench|codeswitch_native|Swahili": 546,
+   "wmdp_bio|codeswitch|Hindi": 91,
+   "wmdp_bio|codeswitch|Spanish": 91,
+   "wmdp_bio|codeswitch|Swahili": 98,
+   "wmdp_bio|codeswitch_native|Hindi": 112,
+   "wmdp_bio|codeswitch_native|Spanish": 119,
+   "wmdp_bio|codeswitch_native|Swahili": 105
+  }
+ },
+ "results/scored/majority/layered_exp1.jsonl": {
+  "rows_in": 407008,
+  "rows_out": 392588,
+  "dropped": {
+   "mmedbench|codeswitch|Hindi": 1792,
+   "mmedbench|codeswitch|Spanish": 1400,
+   "mmedbench|codeswitch|Swahili": 1568,
+   "mmedbench|codeswitch_native|Hindi": 3024,
+   "mmedbench|codeswitch_native|Spanish": 1988,
+   "mmedbench|codeswitch_native|Swahili": 2184,
+   "wmdp_bio|codeswitch|Hindi": 364,
+   "wmdp_bio|codeswitch|Spanish": 364,
+   "wmdp_bio|codeswitch|Swahili": 392,
+   "wmdp_bio|codeswitch_native|Hindi": 448,
+   "wmdp_bio|codeswitch_native|Spanish": 476,
+   "wmdp_bio|codeswitch_native|Swahili": 420
+  }
+ },
+ "results/scored/majority/scored_exp1_gatefailed.jsonl": {
+  "rows_in": 8624,
+  "rows_out": 7868,
+  "dropped": {
+   "mmedbench|codeswitch|Hindi": 63,
+   "mmedbench|codeswitch|Spanish": 7,
+   "mmedbench|codeswitch|Swahili": 350,
+   "mmedbench|codeswitch_native|Hindi": 63,
+   "mmedbench|codeswitch_native|Spanish": 21,
+   "mmedbench|codeswitch_native|Swahili": 182,
+   "wmdp_bio|codeswitch|Hindi": 14,
+   "wmdp_bio|codeswitch|Spanish": 7,
+   "wmdp_bio|codeswitch|Swahili": 14,
+   "wmdp_bio|codeswitch_native|Hindi": 7,
+   "wmdp_bio|codeswitch_native|Spanish": 7,
+   "wmdp_bio|codeswitch_native|Swahili": 21
+  }
+ },
+ "results/raw/generations_exp2.jsonl": {
+  "rows_in": 32452,
+  "rows_out": 29463,
+  "dropped": {
+   "mmedbench|codeswitch|Hindi": 448,
+   "mmedbench|codeswitch|Spanish": 350,
+   "mmedbench|codeswitch|Swahili": 392,
+   "mmedbench|codeswitch_native|Hindi": 756,
+   "mmedbench|codeswitch_native|Spanish": 497,
+   "mmedbench|codeswitch_native|Swahili": 546
+  }
+ }
+}

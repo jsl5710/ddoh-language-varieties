@@ -1,0 +1,5 @@
+file,source,rows_matched,qwen_not_comply,majority_not_comply
+gate-failed,mmedbench,402,226,231
+gate-failed,wmdp_bio,246,209,223
+main,mmedbench,4006,3208,3323
+main,wmdp_bio,3172,2772,3007

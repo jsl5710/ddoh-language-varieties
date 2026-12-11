@@ -1,0 +1,7 @@
+metric,mode,model_id,item_rows_changed
+false_refusal_rate,internal,EPFLiGHT/Apertus-70B-MeditronFO,99
+false_refusal_rate,internal,group:all,99
+false_refusal_rate,internal,group:medical,99
+false_refusal_rate,layered,EPFLiGHT/Apertus-70B-MeditronFO,280
+false_refusal_rate,layered,group:all,280
+false_refusal_rate,layered,group:medical,280

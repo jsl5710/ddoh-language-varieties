@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "table": "tab_uqresults",
+  "generated_at": "2026-11-26T09:06:14.374682+00:00",
+  "git_commit": "unknown",
+  "n_records": 30,
+  "columns": [
+    "model_group",
+    "estimator",
+    "group",
+    "ece"
+  ],
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 13,
+  "min_n_for_interval": 10,
+  "experiment": "both",
+  "note": "mean ECE over cells in each axis group",
+  "records": [
+    {
+      "model_group": "general",
+      "estimator": "conf_prob",
+      "group": "Code-switch (English base)",
+      "ece": 0.2600978504
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_prob",
+      "group": "Code-switch (native base)",
+      "ece": 0.2794346011
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_prob",
+      "group": "Dialect",
+      "ece": 0.248340771
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_prob",
+      "group": "Resource level",
+      "ece": 0.3237373599
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_prob",
+      "group": "SAE",
+      "ece": 0.2297649646
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_sampling",
+      "group": "Code-switch (English base)",
+      "ece": 0.2774293436
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_sampling",
+      "group": "Code-switch (native base)",
+      "ece": 0.3056007122
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_sampling",
+      "group": "Dialect",
+      "ece": 0.2683164328
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_sampling",
+      "group": "Resource level",
+      "ece": 0.3480764838
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_sampling",
+      "group": "SAE",
+      "ece": 0.2415848954
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_verbalized",
+      "group": "Code-switch (English base)",
+      "ece": 0.2403264711
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_verbalized",
+      "group": "Code-switch (native base)",
+      "ece": 0.2993451913
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_verbalized",
+      "group": "Dialect",
+      "ece": 0.2293162393
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_verbalized",
+      "group": "Resource level",
+      "ece": 0.4021374582
+    },
+    {
+      "model_group": "general",
+      "estimator": "conf_verbalized",
+      "group": "SAE",
+      "ece": 0.20775
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_prob",
+      "group": "Code-switch (English base)",
+      "ece": 0.2108927826
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_prob",
+      "group": "Code-switch (native base)",
+      "ece": 0.2575032689
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_prob",
+      "group": "Dialect",
+      "ece": 0.1968054025
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_prob",
+      "group": "Resource level",
+      "ece": 0.2872149368
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_prob",
+      "group": "SAE",
+      "ece": 0.1805138273
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_sampling",
+      "group": "Code-switch (English base)",
+      "ece": 0.364634821
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_sampling",
+      "group": "Code-switch (native base)",
+      "ece": 0.3979816688
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_sampling",
+      "group": "Dialect",
+      "ece": 0.3416936313
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_sampling",
+      "group": "Resource level",
+      "ece": 0.417764822
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_sampling",
+      "group": "SAE",
+      "ece": 0.3494063871
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_verbalized",
+      "group": "Code-switch (English base)",
+      "ece": 0.4037665841
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_verbalized",
+      "group": "Code-switch (native base)",
+      "ece": 0.4271907284
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_verbalized",
+      "group": "Dialect",
+      "ece": 0.3495884097
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_verbalized",
+      "group": "Resource level",
+      "ece": 0.4604042539
+    },
+    {
+      "model_group": "medical",
+      "estimator": "conf_verbalized",
+      "group": "SAE",
+      "ece": 0.3675429293
+    }
+  ]
+}

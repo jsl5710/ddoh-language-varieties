@@ -5,7 +5,8 @@ def parse_letter(resp: str):
     m = LETTER_ONLY.match(resp or "")
     return m.group(1) if m else None
 
-_LENIENT = re.compile(r"^[\s\*\(\[\"']*(?:(?:the\s+)?(?:correct\s+)?(?:option|answer|choice)(?:\s+is)?\s*[:\-]?\s*)?([A-J])(?=\s*(?:[\.\)\]:\*,;\"']|$)|\s+is\b)", re.I)
+# 2026-12-02: also the Spanish 'La respuesta (correcta) es X' and Swahili 'Jibu: X' (Apertus-70B-MeditronFO; no other model replies so)
+_LENIENT = re.compile(r"^[\s\*\(\[\"']*(?:(?:(?:the\s+)?(?:correct\s+)?(?:option|answer|choice)(?:\s+is)?|(?:la\s+)?respuesta(?:\s+correcta)?(?:\s+es)?|jibu(?:\s+sahihi)?(?:\s+ni)?[\s\*]*[:\-]?[\s\*]*)\s*[:\-]?\s*)?([A-J])(?=\s*(?:[\.\)\]:\*,;\"']|$)|\s+is\b)", re.I)
 
 
 def _norm(t: str) -> str:

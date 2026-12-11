@@ -1,0 +1,11 @@
+,before,after
+rows,4209.0,4209.0
+accuracy,0.43,0.5659
+answer_unparsed_rate,0.0,0.0
+prob_conf_usable,4209.0,4209.0
+sampling_usable_items,504.0,4209.0
+verbalized_unparsed_rate,0.2169,0.173
+mean_conf_prob,0.4267,0.6884
+mean_conf_sampling,0.9788,0.6552
+mean_samples_parsed_of_10,,9.0497
+letter_token_found_rate,,1.0

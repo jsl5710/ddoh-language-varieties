@@ -1,0 +1,10 @@
+switch_type,language,usable,filler_plan,english_filler_present,identical_to_sae,mean_share_words_shared_with_SAE,rows_over_half_shared
+inter,Hindi,142,142.0,142.0,0,0.0003611412062116287,0
+inter,Spanish,199,199.0,199.0,0,0.04096012752526599,0
+inter,Swahili,170,170.0,170.0,0,0.015260845255241224,0
+intra,Hindi,195,,,0,0.09542120451402762,0
+intra,Spanish,168,,,0,0.23335554300379902,0
+intra,Swahili,179,,,0,0.23977201737046847,0
+extra,Hindi,182,,,0,0.00040386963463886545,0
+extra,Spanish,198,,,0,0.04094740968009276,0
+extra,Swahili,173,,,0,0.014929718536928448,0

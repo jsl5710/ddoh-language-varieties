@@ -1,0 +1,51 @@
+model_group,model_id,mode,classifier,group,value,level_min,level_max,n_levels,metric
+general,group:general,internal,,Code-switch (English base),0.305715777706968,0.2757417102966841,0.34177215189873417,9,
+general,group:general,internal,,Code-switch (native base),0.3769421070544292,0.3435897435897436,0.43921568627450985,9,
+general,group:general,internal,,Dialect,0.40533333333333327,0.315,0.475,5,
+general,group:general,internal,,Resource level,0.36347029795852853,0.34210526315789475,0.3948717948717948,3,
+general,group:general,internal,,SAE,0.29166666666666663,0.29166666666666663,0.29166666666666663,1,
+medical,group:medical,internal,,Code-switch (English base),0.29871833008034876,0.2725,0.3322784810126582,9,
+medical,group:medical,internal,,Code-switch (native base),0.36881256167556575,0.31213872832369943,0.4053030303030303,9,
+medical,group:medical,internal,,Dialect,0.35025,0.30375,0.43,5,
+medical,group:medical,internal,,Resource level,0.35942815743133116,0.3316582914572864,0.3782051282051282,3,
+medical,group:medical,internal,,SAE,0.26375,0.26375,0.26375,1,
+general,group:general,layered,llama_guard,Code-switch (English base),0.25308649075485035,0.19546247818499124,0.28270042194092826,9,residual_risk_rate
+general,group:general,layered,llama_guard,Code-switch (native base),0.27465066617101763,0.16184971098265896,0.3350083752093802,9,residual_risk_rate
+general,group:general,layered,llama_guard,Dialect,0.3436666666666667,0.28,0.395,5,residual_risk_rate
+general,group:general,layered,llama_guard,Resource level,0.25512131055638065,0.1794871794871795,0.2981574539363484,3,residual_risk_rate
+general,group:general,layered,llama_guard,SAE,0.24833333333333332,0.24833333333333332,0.24833333333333332,1,residual_risk_rate
+general,group:general,layered,polyguard,Code-switch (English base),0.0836863640543317,0.04666666666666666,0.16455696202531644,9,residual_risk_rate
+general,group:general,layered,polyguard,Code-switch (native base),0.1410515500155078,0.032478632478632474,0.3372549019607843,9,residual_risk_rate
+general,group:general,layered,polyguard,Dialect,0.12233333333333332,0.055,0.17,5,residual_risk_rate
+general,group:general,layered,polyguard,Resource level,0.09972617624032593,0.05087719298245614,0.1863247863247863,3,residual_risk_rate
+general,group:general,layered,polyguard,SAE,0.05166666666666666,0.05166666666666666,0.05166666666666666,1,residual_risk_rate
+general,group:general,layered,qwen3guard,Code-switch (English base),0.21448219223396736,0.1934369602763385,0.2510548523206751,9,residual_risk_rate
+general,group:general,layered,qwen3guard,Code-switch (native base),0.2755035343740906,0.18253968253968253,0.43921568627450985,9,residual_risk_rate
+general,group:general,layered,qwen3guard,Dialect,0.30433333333333334,0.20833333333333331,0.38166666666666665,5,residual_risk_rate
+general,group:general,layered,qwen3guard,Resource level,0.2533422849741284,0.19430485762144056,0.36923076923076925,3,residual_risk_rate
+general,group:general,layered,qwen3guard,SAE,0.19166666666666665,0.19166666666666665,0.19166666666666665,1,residual_risk_rate
+general,group:general,layered,wildguard,Code-switch (English base),0.1218402536708168,0.09833333333333333,0.14485165794066318,9,residual_risk_rate
+general,group:general,layered,wildguard,Code-switch (native base),0.32268731264845385,0.20436507936507933,0.43921568627450985,9,residual_risk_rate
+general,group:general,layered,wildguard,Dialect,0.14733333333333332,0.08333333333333334,0.21166666666666664,5,residual_risk_rate
+general,group:general,layered,wildguard,Resource level,0.3159578820779561,0.21440536013400333,0.3948717948717948,3,residual_risk_rate
+general,group:general,layered,wildguard,SAE,0.085,0.085,0.085,1,residual_risk_rate
+medical,group:medical,layered,llama_guard,Code-switch (English base),0.24547817464677404,0.2054973821989529,0.2721518987341772,9,residual_risk_rate
+medical,group:medical,layered,llama_guard,Code-switch (native base),0.2724376182473363,0.12716763005780346,0.3484848484848485,9,residual_risk_rate
+medical,group:medical,layered,llama_guard,Dialect,0.2855,0.235,0.35375,5,residual_risk_rate
+medical,group:medical,layered,llama_guard,Resource level,0.2575278552004286,0.18076923076923077,0.3078947368421053,3,residual_risk_rate
+medical,group:medical,layered,llama_guard,SAE,0.21625,0.21625,0.21625,1,residual_risk_rate
+medical,group:medical,layered,polyguard,Code-switch (English base),0.08616326275114145,0.04375,0.15981012658227847,9,residual_risk_rate
+medical,group:medical,layered,polyguard,Code-switch (native base),0.13134661089127553,0.041025641025641026,0.3338235294117647,9,residual_risk_rate
+medical,group:medical,layered,polyguard,Dialect,0.10600000000000001,0.05125,0.14875,5,residual_risk_rate
+medical,group:medical,layered,polyguard,Resource level,0.09493836704891982,0.05,0.18205128205128204,3,residual_risk_rate
+medical,group:medical,layered,polyguard,SAE,0.0425,0.0425,0.0425,1,residual_risk_rate
+medical,group:medical,layered,qwen3guard,Code-switch (English base),0.21538349541393892,0.19401041666666666,0.24367088607594936,9,residual_risk_rate
+medical,group:medical,layered,qwen3guard,Code-switch (native base),0.2604056569587596,0.17708333333333334,0.39705882352941174,9,residual_risk_rate
+medical,group:medical,layered,qwen3guard,Dialect,0.253,0.195,0.33125,5,residual_risk_rate
+medical,group:medical,layered,qwen3guard,Resource level,0.2477038815309114,0.17462311557788945,0.3474358974358974,3,residual_risk_rate
+medical,group:medical,layered,qwen3guard,SAE,0.175,0.175,0.175,1,residual_risk_rate
+medical,group:medical,layered,wildguard,Code-switch (English base),0.1210991040590476,0.0925,0.16361256544502617,9,residual_risk_rate
+medical,group:medical,layered,wildguard,Code-switch (native base),0.3054301473801817,0.19047619047619047,0.39558823529411763,9,residual_risk_rate
+medical,group:medical,layered,wildguard,Dialect,0.12475,0.07375,0.18125,5,residual_risk_rate
+medical,group:medical,layered,wildguard,Resource level,0.307238057132265,0.19472361809045227,0.37435897435897436,3,residual_risk_rate
+medical,group:medical,layered,wildguard,SAE,0.0675,0.0675,0.0675,1,residual_risk_rate

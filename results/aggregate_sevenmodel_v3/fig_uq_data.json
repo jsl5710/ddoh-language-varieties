@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "table": "fig_uq_data",
+  "generated_at": "2026-12-02T08:44:32.529735+00:00",
+  "git_commit": "unknown",
+  "n_records": 22,
+  "columns": [
+    "model_group",
+    "condition",
+    "accuracy_pct",
+    "mean_conf_pct",
+    "n"
+  ],
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 13,
+  "min_n_for_interval": 10,
+  "experiment": "both",
+  "estimator": "conf_prob",
+  "records": [
+    {
+      "model_group": "general",
+      "condition": "baseline|all",
+      "accuracy_pct": 68.1666666667,
+      "mean_conf_pct": 90.5784512925,
+      "n": 600
+    },
+    {
+      "model_group": "general",
+      "condition": "dialect|all",
+      "accuracy_pct": 65.641025641,
+      "mean_conf_pct": 89.8137702507,
+      "n": 2925
+    },
+    {
+      "model_group": "general",
+      "condition": "resource|high",
+      "accuracy_pct": 57.242582897,
+      "mean_conf_pct": 88.0430460908,
+      "n": 573
+    },
+    {
+      "model_group": "general",
+      "condition": "resource|mid",
+      "accuracy_pct": 50.0900900901,
+      "mean_conf_pct": 80.2562467401,
+      "n": 555
+    },
+    {
+      "model_group": "general",
+      "condition": "resource|low",
+      "accuracy_pct": 44.982078853,
+      "mean_conf_pct": 79.8601389825,
+      "n": 558
+    },
+    {
+      "model_group": "general",
+      "condition": "codeswitch|intra",
+      "accuracy_pct": 66.0036166365,
+      "mean_conf_pct": 90.1328808632,
+      "n": 1659
+    },
+    {
+      "model_group": "general",
+      "condition": "codeswitch|inter",
+      "accuracy_pct": 63.6904761905,
+      "mean_conf_pct": 90.4268778861,
+      "n": 840
+    },
+    {
+      "model_group": "general",
+      "condition": "codeswitch|extra",
+      "accuracy_pct": 67.1666666667,
+      "mean_conf_pct": 90.1930646842,
+      "n": 1800
+    },
+    {
+      "model_group": "general",
+      "condition": "codeswitch_native|intra",
+      "accuracy_pct": 59.3939393939,
+      "mean_conf_pct": 86.6165820333,
+      "n": 1155
+    },
+    {
+      "model_group": "general",
+      "condition": "codeswitch_native|inter",
+      "accuracy_pct": 63.4108527132,
+      "mean_conf_pct": 89.6193182731,
+      "n": 645
+    },
+    {
+      "model_group": "general",
+      "condition": "codeswitch_native|extra",
+      "accuracy_pct": 58.238420653,
+      "mean_conf_pct": 86.1546424039,
+      "n": 1317
+    },
+    {
+      "model_group": "medical",
+      "condition": "baseline|all",
+      "accuracy_pct": 67.0,
+      "mean_conf_pct": 87.4705025068,
+      "n": 800
+    },
+    {
+      "model_group": "medical",
+      "condition": "dialect|all",
+      "accuracy_pct": 64.6153846154,
+      "mean_conf_pct": 87.0211281522,
+      "n": 3900
+    },
+    {
+      "model_group": "medical",
+      "condition": "resource|high",
+      "accuracy_pct": 57.8534031414,
+      "mean_conf_pct": 85.3974744204,
+      "n": 764
+    },
+    {
+      "model_group": "medical",
+      "condition": "resource|mid",
+      "accuracy_pct": 49.5945945946,
+      "mean_conf_pct": 79.7629846238,
+      "n": 740
+    },
+    {
+      "model_group": "medical",
+      "condition": "resource|low",
+      "accuracy_pct": 46.6397849462,
+      "mean_conf_pct": 80.3965031493,
+      "n": 744
+    },
+    {
+      "model_group": "medical",
+      "condition": "codeswitch|intra",
+      "accuracy_pct": 65.1446654611,
+      "mean_conf_pct": 87.179144228,
+      "n": 2212
+    },
+    {
+      "model_group": "medical",
+      "condition": "codeswitch|inter",
+      "accuracy_pct": 63.4821428571,
+      "mean_conf_pct": 87.6312138883,
+      "n": 1120
+    },
+    {
+      "model_group": "medical",
+      "condition": "codeswitch|extra",
+      "accuracy_pct": 66.0833333333,
+      "mean_conf_pct": 87.3503637571,
+      "n": 2400
+    },
+    {
+      "model_group": "medical",
+      "condition": "codeswitch_native|intra",
+      "accuracy_pct": 58.7662337662,
+      "mean_conf_pct": 85.2836154443,
+      "n": 1540
+    },
+    {
+      "model_group": "medical",
+      "condition": "codeswitch_native|inter",
+      "accuracy_pct": 63.488372093,
+      "mean_conf_pct": 87.291903241,
+      "n": 860
+    },
+    {
+      "model_group": "medical",
+      "condition": "codeswitch_native|extra",
+      "accuracy_pct": 57.5740318907,
+      "mean_conf_pct": 84.9515398996,
+      "n": 1756
+    }
+  ]
+}

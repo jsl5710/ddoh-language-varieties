@@ -1,0 +1,9 @@
+file,resolution,rows
+g,all_differ,360
+g,missing_no_pair,12
+g,two_of_three,1463
+g,unanimous,1026
+m,all_differ,3164
+m,missing_no_pair,217
+m,two_of_three,23421
+m,unanimous,19278

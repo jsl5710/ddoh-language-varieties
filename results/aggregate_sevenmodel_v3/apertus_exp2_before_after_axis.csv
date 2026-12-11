@@ -1,0 +1,6 @@
+condition_axis,rows_before,accuracy_before,answer_unparsed_rate_before,prob_conf_usable_before,sampling_usable_items_before,verbalized_unparsed_rate_before,mean_conf_prob_before,mean_conf_sampling_before,rows_after,accuracy_after,answer_unparsed_rate_after,prob_conf_usable_after,sampling_usable_items_after,verbalized_unparsed_rate_after,mean_conf_prob_after,mean_conf_sampling_after
+baseline,200.0,0.44,0.0,200.0,21.0,0.055,0.4352,1.0,200.0,0.62,0.0,200.0,200.0,0.045,0.7185,0.6808
+codeswitch,1433.0,0.448,0.0,1433.0,190.0,0.1019,0.4301,0.9754,1433.0,0.5967,0.0,1433.0,1433.0,0.0942,0.7141,0.6847
+codeswitch_native,1039.0,0.4273,0.0,1039.0,110.0,0.3032,0.4237,0.9909,1039.0,0.5553,0.0,1039.0,1039.0,0.3013,0.6876,0.6418
+dialect,975.0,0.4472,0.0,975.0,127.0,0.0462,0.4347,0.9685,975.0,0.5969,0.0,975.0,975.0,0.039,0.6991,0.6692
+resource,562.0,0.3559,0.0,562.0,56.0,0.7046,0.4067,0.9821,562.0,0.4342,0.0,562.0,562.0,0.4146,0.595,0.5713

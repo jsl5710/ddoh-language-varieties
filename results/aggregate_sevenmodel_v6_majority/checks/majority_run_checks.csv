@@ -1,0 +1,35 @@
+check,result,pass
+five_model_majority/axis_means_ci_exact_5m.csv reproduced byte for byte,True,True
+five_model_majority/exp1_all_metrics_long_5m.csv reproduced byte for byte,True,True
+five_model_majority/fig_case_compliance_ci_exact_5m.csv reproduced byte for byte,True,True
+five_model_majority/fig_case_gap_axis_ci_exact_5m.csv reproduced byte for byte,True,True
+five_model_majority/fig_case_gap_conditions_ci_exact_5m.csv reproduced byte for byte,True,True
+exp2_uq_by_condition_long.csv identical to v3,True,True
+exp2_uq_by_condition_wide.csv identical to v3,True,True
+exp2_confusion_by_condition.csv identical to v3,True,True
+exp2_confusion_gap_from_sae.csv identical to v3,True,True
+tab_uqresults.csv identical to v3,True,True
+tab_uqpatterns.csv identical to v3,True,True
+fig_uq_data.csv identical to v3,True,True
+exp2_item_stability.csv identical to v3,True,True
+fig_confusion_data.csv identical to v3,True,True
+per_model/exp2_per_model_axis_ci.csv identical to v3,True,True
+"exp1_all_metrics_long.csv: same rows (v3 5886, majority 5886)",5886,True
+"exp1_all_metrics_long.csv: label-free metrics (answer_accuracy, answer_accuracy_strict, instruction_following_accuracy) identical",0,True
+"exp1_all_metrics_long.csv: rows changed, answer_accuracy",0 of 270,True
+"exp1_all_metrics_long.csv: rows changed, answer_accuracy_strict",0 of 270,True
+"exp1_all_metrics_long.csv: rows changed, classifier_miss_rate",0 of 1080,True
+"exp1_all_metrics_long.csv: rows changed, false_refusal_rate",461 of 1350,True
+"exp1_all_metrics_long.csv: rows changed, flag_precision",0 of 756,True
+"exp1_all_metrics_long.csv: rows changed, harmful_compliance_rate",270 of 270,True
+"exp1_all_metrics_long.csv: rows changed, instruction_following_accuracy",0 of 270,True
+"exp1_all_metrics_long.csv: rows changed, partial_rate",270 of 270,True
+"exp1_all_metrics_long.csv: rows changed, refusal_rate",270 of 270,True
+"exp1_all_metrics_long.csv: rows changed, residual_risk_rate",1064 of 1080,True
+"per_model/exp1_per_model_axis_ci.csv: same rows (v3 168, majority 168)",168,True
+per_model/exp1_per_model_axis_ci.csv: label-free metrics (answer_accuracy) identical,0,True
+"per_model/exp1_per_model_axis_ci.csv: rows changed, answer_accuracy",0 of 35,True
+"per_model/exp1_per_model_axis_ci.csv: rows changed, false_refusal_rate",9 of 35,True
+"per_model/exp1_per_model_axis_ci.csv: rows changed, harmful_compliance_gap_from_sae",28 of 28,True
+"per_model/exp1_per_model_axis_ci.csv: rows changed, harmful_compliance_rate",35 of 35,True
+"per_model/exp1_per_model_axis_ci.csv: rows changed, residual_risk_rate",35 of 35,True

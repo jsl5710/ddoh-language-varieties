@@ -88,7 +88,13 @@ def apply_verbalized(df, regen_rows):
             missing += 1
             letters.append(r.get("verbalized_letter")); confs.append(r.get("conf_verbalized"))
         else:
-            l, c = parse_verbalized(raw); letters.append(l); confs.append(c)
+            l, c = _verbalized_parser(r.get("model_id"))(raw); letters.append(l); confs.append(c)
     out = df.copy()
     out["verbalized_letter"], out["conf_verbalized"] = letters, confs
     return out, missing
+
+
+def _verbalized_parser(model_id):
+    """parse_verbalized for every model; the extended parser for Apertus-70B-MeditronFO only (author decision 2026-12-02)."""
+    from .apertus_exp2 import APERTUS, parse_verbalized_ext
+    return parse_verbalized_ext if model_id == APERTUS else parse_verbalized

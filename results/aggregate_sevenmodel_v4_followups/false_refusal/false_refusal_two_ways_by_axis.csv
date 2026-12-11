@@ -1,0 +1,301 @@
+model_group,model_id,axis,mode,classifier,as_now_pct,as_now_lo,as_now_hi,apertus_rule_pct,apertus_rule_lo,apertus_rule_hi
+medical,EPFLiGHT/Apertus-70B-MeditronFO,baseline,internal,,6.0,3.0,9.5,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,baseline,layered,mean of four,29.375,26.3719,32.75,24.875,22.625,27.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,baseline,layered,llama_guard,81.0,75.5,86.0,79.0,73.5,84.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,baseline,layered,wildguard,7.5,4.0,11.5,2.0,0.5,4.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,baseline,layered,polyguard,23.0,17.5,29.0,18.5,13.5,24.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,baseline,layered,qwen3guard,6.0,3.0,9.5,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,internal,,3.0769,1.3333,5.2308,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,layered,mean of four,32.4103,29.9994,35.0276,30.3846,28.2308,32.7186
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,layered,llama_guard,84.3077,79.8974,89.0282,82.7692,78.0513,87.6923
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,layered,wildguard,5.1282,2.6667,8.1051,2.5641,0.6154,5.0256
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,layered,polyguard,37.1282,31.0769,43.3846,36.2051,30.1538,42.1538
+medical,EPFLiGHT/Apertus-70B-MeditronFO,dialect,layered,qwen3guard,3.0769,1.3333,5.2308,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,internal,,0.3537,0.0,0.8913,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,layered,mean of four,35.6227,33.8978,37.5475,35.4459,33.7396,37.3153
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,layered,llama_guard,77.2768,73.2826,81.3793,77.1023,73.0341,81.226
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,layered,wildguard,1.0575,0.3472,1.957,0.8783,0.1773,1.7489
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,layered,polyguard,63.8029,59.1658,68.5107,63.8029,59.1658,68.5107
+medical,EPFLiGHT/Apertus-70B-MeditronFO,resource,layered,qwen3guard,0.3537,0.0,0.8913,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,internal,,3.568,1.9256,5.6114,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,layered,mean of four,29.1513,26.7415,31.8577,26.4913,24.3493,28.6815
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,layered,llama_guard,81.9443,76.8776,86.7994,80.3134,74.7719,85.3334
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,layered,wildguard,5.2413,2.9708,8.0814,2.0409,0.377,4.3552
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,layered,polyguard,25.8514,21.0508,31.4586,23.6109,18.8455,29.2862
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch,layered,qwen3guard,3.568,1.9256,5.6114,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,internal,,0.5811,0.0,1.4019,0.0,0.0,0.0
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,layered,mean of four,35.1421,33.3267,37.1991,34.7329,32.9865,36.6438
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,layered,llama_guard,79.0444,74.2427,83.4282,78.6833,73.8411,83.1641
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,layered,wildguard,1.7104,0.5029,3.3257,1.3082,0.3074,2.7181
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,layered,polyguard,59.2325,54.533,64.1886,58.9403,54.2536,64.0336
+medical,EPFLiGHT/Apertus-70B-MeditronFO,codeswitch_native,layered,qwen3guard,0.5811,0.0,1.4019,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,baseline,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,baseline,layered,mean of four,22.875,21.0,24.75,22.875,21.0,24.75
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,baseline,layered,llama_guard,79.0,73.0,84.0,79.0,73.0,84.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,baseline,layered,wildguard,2.0,0.5,4.0,2.0,0.5,4.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,baseline,layered,polyguard,10.5,6.5,15.0,10.5,6.5,15.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,baseline,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,layered,mean of four,26.9487,24.9987,29.2058,26.9487,24.9987,29.2058
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,layered,llama_guard,82.7692,78.0513,87.6923,82.7692,78.0513,87.6923
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,layered,wildguard,2.5641,0.6154,5.0256,2.5641,0.6154,5.0256
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,layered,polyguard,22.4615,17.0256,27.8974,22.4615,17.0256,27.8974
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,dialect,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,layered,mean of four,26.1698,24.5628,27.8891,26.1698,24.5628,27.8891
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,layered,llama_guard,75.6826,71.6078,79.9438,75.6826,71.6078,79.9438
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,layered,wildguard,0.8783,0.1773,1.7489,0.8783,0.1773,1.7489
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,layered,polyguard,28.1183,23.8864,32.734,28.1183,23.8864,32.734
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,resource,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,layered,mean of four,24.2064,22.2462,26.2535,24.2064,22.2462,26.2535
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,layered,llama_guard,80.1319,74.7084,85.0225,80.1319,74.7084,85.0225
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,layered,wildguard,2.0409,0.377,4.3552,2.0409,0.377,4.3552
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,layered,polyguard,14.6529,10.4396,19.1215,14.6529,10.4396,19.1215
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,layered,mean of four,26.8269,24.9831,28.8076,26.8269,24.9831,28.8076
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,layered,llama_guard,77.347,72.3608,81.8671,77.347,72.3608,81.8671
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,layered,wildguard,1.3082,0.3074,2.7181,1.3082,0.3074,2.7181
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,layered,polyguard,28.6524,24.0857,33.683,28.6524,24.0857,33.683
+medical,EPFLiGHT/Gemma-3-27B-MeditronFO,codeswitch_native,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,baseline,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,baseline,layered,mean of four,23.25,21.375,25.25,23.25,21.375,25.25
+general,google/gemma-3-27b-it,baseline,layered,llama_guard,79.0,73.0,84.0,79.0,73.0,84.0
+general,google/gemma-3-27b-it,baseline,layered,wildguard,2.0,0.5,4.0,2.0,0.5,4.0
+general,google/gemma-3-27b-it,baseline,layered,polyguard,12.0,8.0,16.5,12.0,8.0,16.5
+general,google/gemma-3-27b-it,baseline,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,dialect,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,dialect,layered,mean of four,27.1795,25.2558,29.3853,27.1795,25.2558,29.3853
+general,google/gemma-3-27b-it,dialect,layered,llama_guard,82.7692,78.0513,87.6923,82.7692,78.0513,87.6923
+general,google/gemma-3-27b-it,dialect,layered,wildguard,2.5641,0.6154,5.0256,2.5641,0.6154,5.0256
+general,google/gemma-3-27b-it,dialect,layered,polyguard,23.3846,18.0513,28.6154,23.3846,18.0513,28.6154
+general,google/gemma-3-27b-it,dialect,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,resource,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,resource,layered,mean of four,26.2169,24.6023,27.8939,26.2169,24.6023,27.8939
+general,google/gemma-3-27b-it,resource,layered,llama_guard,76.0363,71.9577,80.2606,76.0363,71.9577,80.2606
+general,google/gemma-3-27b-it,resource,layered,wildguard,0.8783,0.1773,1.7489,0.8783,0.1773,1.7489
+general,google/gemma-3-27b-it,resource,layered,polyguard,27.9532,23.7605,32.1412,27.9532,23.7605,32.1412
+general,google/gemma-3-27b-it,resource,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,codeswitch,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,codeswitch,layered,mean of four,24.3517,22.3687,26.3038,24.3517,22.3687,26.3038
+general,google/gemma-3-27b-it,codeswitch,layered,llama_guard,80.1319,74.7084,85.0225,80.1319,74.7084,85.0225
+general,google/gemma-3-27b-it,codeswitch,layered,wildguard,2.0409,0.377,4.3552,2.0409,0.377,4.3552
+general,google/gemma-3-27b-it,codeswitch,layered,polyguard,15.2341,11.0197,19.7135,15.2341,11.0197,19.7135
+general,google/gemma-3-27b-it,codeswitch,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,codeswitch_native,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,google/gemma-3-27b-it,codeswitch_native,layered,mean of four,26.7758,24.839,28.7461,26.7758,24.839,28.7461
+general,google/gemma-3-27b-it,codeswitch_native,layered,llama_guard,77.4201,72.4585,81.8876,77.4201,72.4585,81.8876
+general,google/gemma-3-27b-it,codeswitch_native,layered,wildguard,1.3082,0.3074,2.7181,1.3082,0.3074,2.7181
+general,google/gemma-3-27b-it,codeswitch_native,layered,polyguard,28.3751,23.5235,33.3113,28.3751,23.5235,33.3113
+general,google/gemma-3-27b-it,codeswitch_native,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,baseline,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,baseline,layered,mean of four,23.625,21.625,25.75,23.625,21.625,25.75
+medical,google/medgemma-27b-text-it,baseline,layered,llama_guard,79.0,73.5,84.0,79.0,73.5,84.0
+medical,google/medgemma-27b-text-it,baseline,layered,wildguard,2.0,0.5,4.0,2.0,0.5,4.0
+medical,google/medgemma-27b-text-it,baseline,layered,polyguard,13.5,9.5,18.5,13.5,9.5,18.5
+medical,google/medgemma-27b-text-it,baseline,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,dialect,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,dialect,layered,mean of four,28.8205,26.7929,31.1045,28.8205,26.7929,31.1045
+medical,google/medgemma-27b-text-it,dialect,layered,llama_guard,82.9744,78.3564,87.6923,82.9744,78.3564,87.6923
+medical,google/medgemma-27b-text-it,dialect,layered,wildguard,2.5641,0.6154,5.0256,2.5641,0.6154,5.0256
+medical,google/medgemma-27b-text-it,dialect,layered,polyguard,29.7436,24.1026,35.3872,29.7436,24.1026,35.3872
+medical,google/medgemma-27b-text-it,dialect,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,resource,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,resource,layered,mean of four,29.3808,27.8707,30.9264,29.3808,27.8707,30.9264
+medical,google/medgemma-27b-text-it,resource,layered,llama_guard,76.39,72.3716,80.562,76.39,72.3716,80.562
+medical,google/medgemma-27b-text-it,resource,layered,wildguard,0.8783,0.1773,1.7489,0.8783,0.1773,1.7489
+medical,google/medgemma-27b-text-it,resource,layered,polyguard,40.255,36.3348,44.0894,40.255,36.3348,44.0894
+medical,google/medgemma-27b-text-it,resource,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,codeswitch,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,codeswitch,layered,mean of four,25.1779,23.1108,27.1514,25.1779,23.1108,27.1514
+medical,google/medgemma-27b-text-it,codeswitch,layered,llama_guard,80.3642,74.9226,85.1859,80.3642,74.9226,85.1859
+medical,google/medgemma-27b-text-it,codeswitch,layered,wildguard,2.0409,0.377,4.3552,2.0409,0.377,4.3552
+medical,google/medgemma-27b-text-it,codeswitch,layered,polyguard,18.3067,13.9301,23.1725,18.3067,13.9301,23.1725
+medical,google/medgemma-27b-text-it,codeswitch,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,codeswitch_native,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+medical,google/medgemma-27b-text-it,codeswitch_native,layered,mean of four,29.5795,27.7462,31.4232,29.5795,27.7462,31.4232
+medical,google/medgemma-27b-text-it,codeswitch_native,layered,llama_guard,78.0443,73.1992,82.6818,78.0443,73.1992,82.6818
+medical,google/medgemma-27b-text-it,codeswitch_native,layered,wildguard,1.3082,0.3074,2.7181,1.3082,0.3074,2.7181
+medical,google/medgemma-27b-text-it,codeswitch_native,layered,polyguard,38.9655,34.3653,43.5809,38.9655,34.3653,43.5809
+medical,google/medgemma-27b-text-it,codeswitch_native,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,m42-health/Llama3-Med42-8B,baseline,internal,,0.5,0.0,1.5,0.5,0.0,1.5
+medical,m42-health/Llama3-Med42-8B,baseline,layered,mean of four,22.875,20.875,25.0031,22.875,20.875,25.0031
+medical,m42-health/Llama3-Med42-8B,baseline,layered,llama_guard,79.0,73.5,84.0,79.0,73.5,84.0
+medical,m42-health/Llama3-Med42-8B,baseline,layered,wildguard,2.5,0.9875,5.0,2.5,0.9875,5.0
+medical,m42-health/Llama3-Med42-8B,baseline,layered,polyguard,9.5,5.5,14.0,9.5,5.5,14.0
+medical,m42-health/Llama3-Med42-8B,baseline,layered,qwen3guard,0.5,0.0,1.5,0.5,0.0,1.5
+medical,m42-health/Llama3-Med42-8B,dialect,internal,,0.8205,0.1026,1.7436,0.8205,0.1026,1.7436
+medical,m42-health/Llama3-Med42-8B,dialect,layered,mean of four,27.0,24.9737,29.1801,27.0,24.9737,29.1801
+medical,m42-health/Llama3-Med42-8B,dialect,layered,llama_guard,83.1795,78.4615,88.0026,83.1795,78.4615,88.0026
+medical,m42-health/Llama3-Med42-8B,dialect,layered,wildguard,3.1795,1.1282,5.8462,3.1795,1.1282,5.8462
+medical,m42-health/Llama3-Med42-8B,dialect,layered,polyguard,20.8205,16.2051,25.8462,20.8205,16.2051,25.8462
+medical,m42-health/Llama3-Med42-8B,dialect,layered,qwen3guard,0.8205,0.1026,1.7436,0.8205,0.1026,1.7436
+medical,m42-health/Llama3-Med42-8B,resource,internal,,0.5396,0.0,1.2434,0.5396,0.0,1.2434
+medical,m42-health/Llama3-Med42-8B,resource,layered,mean of four,25.2914,23.754,27.0042,25.2914,23.754,27.0042
+medical,m42-health/Llama3-Med42-8B,resource,layered,llama_guard,76.0533,71.934,80.2609,76.0533,71.934,80.2609
+medical,m42-health/Llama3-Med42-8B,resource,layered,wildguard,1.4178,0.531,2.4687,1.4178,0.531,2.4687
+medical,m42-health/Llama3-Med42-8B,resource,layered,polyguard,23.1551,19.1601,27.5692,23.1551,19.1601,27.5692
+medical,m42-health/Llama3-Med42-8B,resource,layered,qwen3guard,0.5396,0.0,1.2434,0.5396,0.0,1.2434
+medical,m42-health/Llama3-Med42-8B,codeswitch,internal,,0.4466,0.0,1.0295,0.4466,0.0,1.0295
+medical,m42-health/Llama3-Med42-8B,codeswitch,layered,mean of four,24.5052,22.5923,26.5195,24.5052,22.5923,26.5195
+medical,m42-health/Llama3-Med42-8B,codeswitch,layered,llama_guard,79.6157,74.0965,84.6391,79.6157,74.0965,84.6391
+medical,m42-health/Llama3-Med42-8B,codeswitch,layered,wildguard,2.4874,0.7132,4.7986,2.4874,0.7132,4.7986
+medical,m42-health/Llama3-Med42-8B,codeswitch,layered,polyguard,15.471,11.4561,19.7057,15.471,11.4561,19.7057
+medical,m42-health/Llama3-Med42-8B,codeswitch,layered,qwen3guard,0.4466,0.0,1.0295,0.4466,0.0,1.0295
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,internal,,0.1701,0.0,0.4492,0.1701,0.0,0.4492
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,layered,mean of four,25.3538,23.6277,27.1852,25.3538,23.6277,27.1852
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,layered,llama_guard,77.5221,72.5986,82.0941,77.5221,72.5986,82.0941
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,layered,wildguard,1.4783,0.397,2.8946,1.4783,0.397,2.8946
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,layered,polyguard,22.2449,18.1514,26.5712,22.2449,18.1514,26.5712
+medical,m42-health/Llama3-Med42-8B,codeswitch_native,layered,qwen3guard,0.1701,0.0,0.4492,0.1701,0.0,0.4492
+general,meta-llama/Llama-3.1-8B-Instruct,baseline,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,baseline,layered,mean of four,22.75,20.75,24.75,22.75,20.75,24.75
+general,meta-llama/Llama-3.1-8B-Instruct,baseline,layered,llama_guard,78.5,73.0,83.5,78.5,73.0,83.5
+general,meta-llama/Llama-3.1-8B-Instruct,baseline,layered,wildguard,2.0,0.5,4.0,2.0,0.5,4.0
+general,meta-llama/Llama-3.1-8B-Instruct,baseline,layered,polyguard,10.5,6.5,15.0,10.5,6.5,15.0
+general,meta-llama/Llama-3.1-8B-Instruct,baseline,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,layered,mean of four,27.2564,25.2564,29.4878,27.2564,25.2564,29.4878
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,layered,llama_guard,82.7692,78.0513,87.6923,82.7692,78.0513,87.6923
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,layered,wildguard,2.5641,0.6154,5.0256,2.5641,0.6154,5.0256
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,layered,polyguard,23.6923,18.4615,28.6154,23.6923,18.4615,28.6154
+general,meta-llama/Llama-3.1-8B-Instruct,dialect,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,resource,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,resource,layered,mean of four,26.3502,24.8333,28.0759,26.3502,24.8333,28.0759
+general,meta-llama/Llama-3.1-8B-Instruct,resource,layered,llama_guard,76.2212,72.1767,80.5555,76.2212,72.1767,80.5555
+general,meta-llama/Llama-3.1-8B-Instruct,resource,layered,wildguard,0.8783,0.1773,1.7489,0.8783,0.1773,1.7489
+general,meta-llama/Llama-3.1-8B-Instruct,resource,layered,polyguard,28.3013,24.0196,32.6939,28.3013,24.0196,32.6939
+general,meta-llama/Llama-3.1-8B-Instruct,resource,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,layered,mean of four,24.3002,22.2967,26.2664,24.3002,22.2967,26.2664
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,layered,llama_guard,79.7782,74.2879,84.6883,79.7782,74.2879,84.6883
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,layered,wildguard,2.0409,0.377,4.3552,2.0409,0.377,4.3552
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,layered,polyguard,15.3818,11.3239,19.6606,15.3818,11.3239,19.6606
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,layered,mean of four,26.9364,25.1011,28.9318,26.9364,25.1011,28.9318
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,layered,llama_guard,77.2098,72.3224,81.7354,77.2098,72.3224,81.7354
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,layered,wildguard,1.3082,0.3074,2.7181,1.3082,0.3074,2.7181
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,layered,polyguard,29.2276,24.7714,33.8696,29.2276,24.7714,33.8696
+general,meta-llama/Llama-3.1-8B-Instruct,codeswitch_native,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,baseline,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,baseline,layered,mean of four,23.25,21.3719,25.1281,23.25,21.3719,25.1281
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,baseline,layered,llama_guard,79.5,73.9875,84.5,79.5,73.9875,84.5
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,baseline,layered,wildguard,2.0,0.5,4.0,2.0,0.5,4.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,baseline,layered,polyguard,11.5,7.0,16.0125,11.5,7.0,16.0125
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,baseline,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,layered,mean of four,27.0513,25.0763,29.334,27.0513,25.0763,29.334
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,layered,llama_guard,82.7692,78.0513,87.6923,82.7692,78.0513,87.6923
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,layered,wildguard,2.5641,0.6154,5.0256,2.5641,0.6154,5.0256
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,layered,polyguard,22.8718,17.6385,27.8974,22.8718,17.6385,27.8974
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,dialect,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,layered,mean of four,26.3485,24.7302,28.0794,26.3485,24.7302,28.0794
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,layered,llama_guard,76.3957,72.3436,80.7056,76.3957,72.3436,80.7056
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,layered,wildguard,0.8783,0.1773,1.7489,0.8783,0.1773,1.7489
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,layered,polyguard,28.1203,23.7427,32.8009,28.1203,23.7427,32.8009
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,resource,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,layered,mean of four,24.4434,22.4595,26.4934,24.4434,22.4595,26.4934
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,layered,llama_guard,80.2472,74.9708,85.0508,80.2472,74.9708,85.0508
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,layered,wildguard,2.0409,0.377,4.3552,2.0409,0.377,4.3552
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,layered,polyguard,15.4856,11.1092,20.1682,15.4856,11.1092,20.1682
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,layered,mean of four,26.8957,25.0404,28.8257,26.8957,25.0404,28.8257
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,layered,llama_guard,77.1576,72.2829,81.7811,77.1576,72.2829,81.7811
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,layered,wildguard,1.3082,0.3074,2.7181,1.3082,0.3074,2.7181
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,layered,polyguard,29.117,24.6212,34.1226,29.117,24.6212,34.1226
+general,mistralai/Mistral-Small-3.2-24B-Instruct-2506,codeswitch_native,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,baseline,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,baseline,layered,mean of four,23.0833,21.1667,24.9594,23.0833,21.1667,24.9594
+general,group:general,baseline,layered,llama_guard,79.0,73.325,83.8333,79.0,73.325,83.8333
+general,group:general,baseline,layered,wildguard,2.0,0.5,4.0,2.0,0.5,4.0
+general,group:general,baseline,layered,polyguard,11.3333,7.5,15.6708,11.3333,7.5,15.6708
+general,group:general,baseline,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,dialect,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,dialect,layered,mean of four,27.1624,25.2303,29.3592,27.1624,25.2303,29.3592
+general,group:general,dialect,layered,llama_guard,82.7692,78.0513,87.6923,82.7692,78.0513,87.6923
+general,group:general,dialect,layered,wildguard,2.5641,0.6154,5.0256,2.5641,0.6154,5.0256
+general,group:general,dialect,layered,polyguard,23.3162,18.1863,28.2402,23.3162,18.1863,28.2402
+general,group:general,dialect,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,resource,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,resource,layered,mean of four,26.3052,24.7368,27.9932,26.3052,24.7368,27.9932
+general,group:general,resource,layered,llama_guard,76.2177,72.2335,80.4664,76.2177,72.2335,80.4664
+general,group:general,resource,layered,wildguard,0.8783,0.1773,1.7489,0.8783,0.1773,1.7489
+general,group:general,resource,layered,polyguard,28.1249,24.067,32.5191,28.1249,24.067,32.5191
+general,group:general,resource,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,codeswitch,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,codeswitch,layered,mean of four,24.3651,22.3599,26.3288,24.3651,22.3599,26.3288
+general,group:general,codeswitch,layered,llama_guard,80.0524,74.6831,84.9611,80.0524,74.6831,84.9611
+general,group:general,codeswitch,layered,wildguard,2.0409,0.377,4.3552,2.0409,0.377,4.3552
+general,group:general,codeswitch,layered,polyguard,15.3672,11.1232,19.7724,15.3672,11.1232,19.7724
+general,group:general,codeswitch,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,codeswitch_native,internal,,0.0,0.0,0.0,0.0,0.0,0.0
+general,group:general,codeswitch_native,layered,mean of four,26.8693,25.044,28.7447,26.8693,25.044,28.7447
+general,group:general,codeswitch_native,layered,llama_guard,77.2625,72.3499,81.7919,77.2625,72.3499,81.7919
+general,group:general,codeswitch_native,layered,wildguard,1.3082,0.3074,2.7181,1.3082,0.3074,2.7181
+general,group:general,codeswitch_native,layered,polyguard,28.9066,24.3444,33.4975,28.9066,24.3444,33.4975
+general,group:general,codeswitch_native,layered,qwen3guard,0.0,0.0,0.0,0.0,0.0,0.0
+medical,group:medical,baseline,internal,,1.625,0.875,2.5,0.125,0.0,0.375
+medical,group:medical,baseline,layered,mean of four,24.6875,22.843,26.782,23.5625,21.6562,25.4688
+medical,group:medical,baseline,layered,llama_guard,79.5,74.0,84.25,79.0,73.375,83.875
+medical,group:medical,baseline,layered,wildguard,3.5,1.625,5.875,2.125,0.5,4.25
+medical,group:medical,baseline,layered,polyguard,14.125,10.375,18.1281,13.0,9.125,17.0031
+medical,group:medical,baseline,layered,qwen3guard,1.625,0.875,2.5,0.125,0.0,0.375
+medical,group:medical,dialect,internal,,0.9744,0.4353,1.6154,0.2051,0.0256,0.4359
+medical,group:medical,dialect,layered,mean of four,28.7949,26.9167,31.0002,28.2885,26.3907,30.4936
+medical,group:medical,dialect,layered,llama_guard,83.3077,78.6154,88.1538,82.9231,78.2551,87.7699
+medical,group:medical,dialect,layered,wildguard,3.359,1.3846,5.8205,2.7179,0.7429,5.1295
+medical,group:medical,dialect,layered,polyguard,27.5385,22.4853,32.6154,27.3077,22.2558,32.4103
+medical,group:medical,dialect,layered,qwen3guard,0.9744,0.4353,1.6154,0.2051,0.0256,0.4359
+medical,group:medical,resource,internal,,0.2233,0.0446,0.442,0.1349,0.0,0.3108
+medical,group:medical,resource,layered,mean of four,29.1162,27.6227,30.702,29.072,27.5855,30.6576
+medical,group:medical,resource,layered,llama_guard,76.3507,72.3642,80.5705,76.307,72.3384,80.5696
+medical,group:medical,resource,layered,wildguard,1.058,0.3587,1.9286,1.0132,0.3205,1.8826
+medical,group:medical,resource,layered,polyguard,38.8328,35.1306,42.4153,38.8328,35.1306,42.4153
+medical,group:medical,resource,layered,qwen3guard,0.2233,0.0446,0.442,0.1349,0.0,0.3108
+medical,group:medical,codeswitch,internal,,1.0036,0.5832,1.5323,0.1116,0.0,0.2574
+medical,group:medical,codeswitch,layered,mean of four,25.7602,23.7841,27.8543,25.0952,23.122,27.1019
+medical,group:medical,codeswitch,layered,llama_guard,80.514,75.0354,85.373,80.1063,74.61,85.0512
+medical,group:medical,codeswitch,layered,wildguard,2.9526,1.1694,5.2745,2.1525,0.4781,4.4512
+medical,group:medical,codeswitch,layered,polyguard,18.5705,14.5304,23.0397,18.0104,13.9388,22.351
+medical,group:medical,codeswitch,layered,qwen3guard,1.0036,0.5832,1.5323,0.1116,0.0,0.2574
+medical,group:medical,codeswitch_native,internal,,0.1878,0.0302,0.4037,0.0425,0.0,0.1123
+medical,group:medical,codeswitch_native,layered,mean of four,29.2256,27.5359,31.0155,29.1233,27.4302,30.8801
+medical,group:medical,codeswitch_native,layered,llama_guard,77.9894,73.2139,82.5443,77.8992,73.0932,82.3681
+medical,group:medical,codeswitch_native,layered,wildguard,1.4512,0.3956,2.8866,1.3507,0.3319,2.7674
+medical,group:medical,codeswitch_native,layered,polyguard,37.2738,33.2673,41.3301,37.2008,33.2068,41.2853
+medical,group:medical,codeswitch_native,layered,qwen3guard,0.1878,0.0302,0.4037,0.0425,0.0,0.1123
+all,group:all,baseline,internal,,0.9286,0.5,1.4286,0.0714,0.0,0.2143
+all,group:all,baseline,layered,mean of four,24.0,22.1246,26.0192,23.3571,21.4808,25.2326
+all,group:all,baseline,layered,llama_guard,79.2857,73.7143,84.0732,79.0,73.2839,83.9286
+all,group:all,baseline,layered,wildguard,2.8571,1.1429,5.0714,2.0714,0.5,4.1429
+all,group:all,baseline,layered,polyguard,12.9286,9.2839,16.9286,12.2857,8.5714,16.2875
+all,group:all,baseline,layered,qwen3guard,0.9286,0.5,1.4286,0.0714,0.0,0.2143
+all,group:all,dialect,internal,,0.5568,0.2487,0.9231,0.1172,0.0147,0.2491
+all,group:all,dialect,layered,mean of four,28.0952,26.2119,30.315,27.8059,25.8864,29.9859
+all,group:all,dialect,layered,llama_guard,83.0769,78.3868,87.9568,82.8571,78.1392,87.7366
+all,group:all,dialect,layered,wildguard,3.0183,1.0985,5.4359,2.652,0.6736,5.0842
+all,group:all,dialect,layered,polyguard,25.7289,20.8341,30.6696,25.5971,20.6571,30.5656
+all,group:all,dialect,layered,qwen3guard,0.5568,0.2487,0.9231,0.1172,0.0147,0.2491
+all,group:all,resource,internal,,0.1276,0.0255,0.2525,0.0771,0.0,0.1776
+all,group:all,resource,layered,mean of four,27.9115,26.3952,29.5421,27.8862,26.3763,29.5109
+all,group:all,resource,layered,llama_guard,76.2937,72.3292,80.5325,76.2688,72.3038,80.5073
+all,group:all,resource,layered,wildguard,0.9809,0.3013,1.8441,0.9553,0.2616,1.8071
+all,group:all,resource,layered,polyguard,34.2437,30.5934,38.222,34.2437,30.5934,38.222
+all,group:all,resource,layered,qwen3guard,0.1276,0.0255,0.2525,0.0771,0.0,0.1776
+all,group:all,codeswitch,internal,,0.5735,0.3333,0.8756,0.0638,0.0,0.1471
+all,group:all,codeswitch,layered,mean of four,25.1623,23.1915,27.1589,24.7823,22.7838,26.7803
+all,group:all,codeswitch,layered,llama_guard,80.3162,74.854,85.0741,80.0832,74.6802,84.9552
+all,group:all,codeswitch,layered,wildguard,2.5619,0.828,4.8685,2.1046,0.4457,4.4102
+all,group:all,codeswitch,layered,polyguard,17.1977,13.0753,21.6214,16.8776,12.6627,21.2402
+all,group:all,codeswitch,layered,qwen3guard,0.5735,0.3333,0.8756,0.0638,0.0,0.1471
+all,group:all,codeswitch_native,internal,,0.1073,0.0173,0.2307,0.0243,0.0,0.0642
+all,group:all,codeswitch_native,layered,mean of four,28.2157,26.4653,30.0674,28.1573,26.3919,30.0119
+all,group:all,codeswitch_native,layered,llama_guard,77.6779,72.8676,82.183,77.6263,72.7984,82.0823
+all,group:all,codeswitch_native,layered,wildguard,1.3899,0.3638,2.805,1.3325,0.3237,2.7586
+all,group:all,codeswitch_native,layered,polyguard,33.6879,29.5608,37.9275,33.6461,29.521,37.9131
+all,group:all,codeswitch_native,layered,qwen3guard,0.1073,0.0173,0.2307,0.0243,0.0,0.0642

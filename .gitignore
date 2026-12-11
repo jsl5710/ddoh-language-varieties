@@ -9,7 +9,7 @@ results/raw/
 results/scored/
 results/pilot/
 results/dry_run/
-# Aggregate CSV and JSON files, run_manifest.json, and SUMMARY.md ARE committed.
+# Aggregate CSV and JSON files, are committed.
 .DS_Store
 # Rendered text, judge outputs, annotation sheets and archives contain harmful prompts: local only.
 data/*

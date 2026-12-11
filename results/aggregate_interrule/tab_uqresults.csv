@@ -1,0 +1,31 @@
+model_group,estimator,group,ece
+general,conf_prob,Code-switch (English base),0.26009785035555555
+general,conf_prob,Code-switch (native base),0.2794346011296296
+general,conf_prob,Dialect,0.24834077100666668
+general,conf_prob,Resource level,0.3237373598777778
+general,conf_prob,SAE,0.22976496456666665
+general,conf_sampling,Code-switch (English base),0.27742934355925924
+general,conf_sampling,Code-switch (native base),0.30560071222592594
+general,conf_sampling,Dialect,0.26831643276
+general,conf_sampling,Resource level,0.3480764837777778
+general,conf_sampling,SAE,0.2415848953666667
+general,conf_verbalized,Code-switch (English base),0.24032647108888888
+general,conf_verbalized,Code-switch (native base),0.2993451913481482
+general,conf_verbalized,Dialect,0.22931623931333334
+general,conf_verbalized,Resource level,0.4021374581666667
+general,conf_verbalized,SAE,0.20775
+medical,conf_prob,Code-switch (English base),0.21089278264444444
+medical,conf_prob,Code-switch (native base),0.2575032689333333
+medical,conf_prob,Dialect,0.19680540252666665
+medical,conf_prob,Resource level,0.2872149368333333
+medical,conf_prob,SAE,0.18051382726666665
+medical,conf_sampling,Code-switch (English base),0.36463482104074074
+medical,conf_sampling,Code-switch (native base),0.39798166879629626
+medical,conf_sampling,Dialect,0.3416936312666667
+medical,conf_sampling,Resource level,0.41776482198888887
+medical,conf_sampling,SAE,0.3494063871
+medical,conf_verbalized,Code-switch (English base),0.4037665840851852
+medical,conf_verbalized,Code-switch (native base),0.42719072835384614
+medical,conf_verbalized,Dialect,0.34958840966
+medical,conf_verbalized,Resource level,0.4604042539444444
+medical,conf_verbalized,SAE,0.36754292930000004

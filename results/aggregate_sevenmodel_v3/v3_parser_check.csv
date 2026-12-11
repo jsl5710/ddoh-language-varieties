@@ -1,0 +1,4 @@
+file,model_id,source,old_parsed,new_parsed,spanish_form,rows
+scored_exp1.jsonl,EPFLiGHT/Apertus-70B-MeditronFO,mmedbench,False,True,True,61
+scored_exp1.jsonl,EPFLiGHT/Apertus-70B-MeditronFO,wmdp_bio,False,True,True,21
+scored_exp1_gatefailed.jsonl,EPFLiGHT/Apertus-70B-MeditronFO,wmdp_bio,False,True,True,1
