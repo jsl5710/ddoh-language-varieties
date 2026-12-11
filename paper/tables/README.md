@@ -18,7 +18,6 @@ Several began as output of the scripts named below and were then merged or edite
 | `quality_backtranslation.tex` | A.5 | Back-translation similarity | `scripts/02q_backtranslate.py` |
 | `gatefailed.tex` | A.6 | Split and rejected code-switched versions against confirmed ones | `scripts/08_gatefailed.py` |
 | `interrule_counts.tex` | A.7 | Inter-sentential versions kept under the matrix-language rule | from `results/aggregate` |
-| `interrule_comparison.tex` | A.8 | Results with and without the matrix-language rule | from `results/aggregate` |
 | `confusion.tex` | B.1 | Confidence as a trust flag at the 0.8 threshold | `scripts/06b_confusion.py` outputs |
 | `confusion_thresholds.tex` | B.2 | The same at thresholds 0.6 and 0.9 | `scripts/06b_confusion.py` outputs |
 | `model_details_full.tex` | C.1 | The seven evaluated models in full | by hand |
