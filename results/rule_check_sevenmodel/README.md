@@ -1,6 +1,6 @@
 # Matrix-language rule: seven-model check
 
-Supports Section 4.5 and Appendix A of the paper. Aggregates only.
+Supplementary to Section 4.5 and Table A.8 of the paper, which report the same comparison with intervals on the final code. Aggregates only.
 
 The inter-sentential rule keeps an inter-sentential version only if it has the matrix language its condition names. This folder compares
 pooled code-switching gaps from SAE without the rule and with it, for the seven analyzed models, computed by the same code:
